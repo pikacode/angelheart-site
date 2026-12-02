@@ -182,3 +182,5 @@ header:has(.brand-mark) .lead { grid-column: 1 / -1; margin-top: 18px; font-size
   header:has(.brand-mark) .brand-mark { width: 88px; height: 88px; border-radius: 20px; }
   header:has(.brand-mark) h1 { font-size: 22px; }
 }
+.row .chips { margin-top: 6px; gap: 4px; }
+.row .chips span { padding: 0 7px; font-size: 11px; line-height: 18px; }
