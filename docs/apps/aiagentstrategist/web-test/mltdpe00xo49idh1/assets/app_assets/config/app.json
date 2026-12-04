@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "appID": "aiagentstrategist",
+  "brand": {
+    "name": {
+      "latin": "AIエージェント・ストラテジスト",
+      "japanese": "試験対策"
+    },
+    "tagline": "読む・解く・試す",
+    "startButton": "AI戦略家への一歩を",
+    "welcomeMessage": [
+      "いっしょに合格を目指しましょう。",
+      "読む・解く・試すで、しっかり対策。"
+    ],
+    "appStoreID": "6842883776",
+    "appStoreProviderToken": "129453709",
+    "supportEmail": "support@angelheart.ai",
+    "links": {
+      "privacy": "https://angelheart.ai/apps/aiagentstrategist/privacy/",
+      "terms": "https://angelheart.ai/apps/aiagentstrategist/terms/",
+      "support": "https://angelheart.ai/apps/aiagentstrategist/support/",
+      "webTest": "https://angelheart.ai/apps/aiagentstrategist/web-test/mltdpe00xo49idh1/"
+    },
+    "termsRevision": 1,
+    "unofficialTitles": [
+      "非公式のアプリです",
+      "問題・解説について",
+      "試験の申込み・最新情報"
+    ],
+    "unofficialMessage": [
+      "本アプリは個人が開発した非公式の学習アプリです。一般社団法人AICX協会が作成・承認したものではありません。",
+      "問題・解説・シラバス解説は、公式シラバスの到達目標をもとに独自に作成したもので、実際の試験問題や公式教材ではありません。",
+      "試験の申込みや最新の情報は、AICX協会の公式サイトでご確認ください。"
+    ],
+    "syllabusAbout": {
+      "points": [
+        "AICX協会公式の教材ではありません。",
+        "知識の範囲は公式シラバスと同じです。",
+        "公式シラバスのSectionごとに書き下ろした解説です。",
+        "各節の最後に試験の要点があります。",
+        "問題も公式の内容をもとに作っています。"
+      ]
+    },
+    "markPractice": {
+      "text": "AIエージェントに任せる範囲は、業務の目的とリスクから決める。",
+      "marked": "業務の目的とリスクから決める"
+    }
+  },
+  "exams": [
+    "AIAS"
+  ],
+  "brandBooks": [
+    "AIAS"
+  ],
+  "groups": [
+    {
+      "id": "aias",
+      "title": "AIエージェント・ストラテジスト",
+      "dot": {
+        "light": "#3949AB",
+        "dark": "#7986CB"
+      },
+      "exams": [
+        "AIAS"
+      ]
+    }
+  ],
+  "entitlements": [
+    {
+      "id": "aias",
+      "exams": [
+        "AIAS"
+      ]
+    }
+  ],
+  "bundles": [],
+  "appIcons": [
+    {
+      "name": "white",
+      "title": "クラシック"
+    },
+    {
+      "name": "night",
+      "title": "ナイト",
+      "alternateName": "AppIcon-Night"
+    },
+    {
+      "name": "color",
+      "title": "カラー",
+      "alternateName": "AppIcon-Color"
+    }
+  ],
+  "sync": {
+    "root": "apps/aiagentstrategist/users/{uid}"
+  },
+  "firebase": {
+    "android": {
+      "apiKey": "AIzaSyDBR8Edsi1tVEkQZeHY1Hmf7OYQ1N0_ZHU",
+      "appId": "1:23389998110:android:df0083ccaeeb38ce71320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyBrY_wuvG5ZpDSm8yvPCbWwJ6xTk8IHSgA",
+      "appId": "1:23389998110:web:79e0541a6320129071320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    }
+  },
+  "firebaseDev": {
+    "ios": {
+      "apiKey": "AIzaSyDpm-iylFHyWPdK6Q7lfP_iNGRcSl1dt4o",
+      "appId": "1:572734184295:ios:47314a21c4368db0b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app",
+      "iosBundleId": "ai.angelheart.aiagentstrategist",
+      "iosClientId": "572734184295-r9r84c860i176sgkemc8oi29d0n0p2tr.apps.googleusercontent.com"
+    },
+    "android": {
+      "apiKey": "AIzaSyBl58BnC71KAdkBIRIOswherr-YdVHBEck",
+      "appId": "1:572734184295:android:e7cf193f51458c66b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyCQYUzbzflqYVdEKUdREMNT5ducXsDwP1A",
+      "appId": "1:572734184295:web:d73b1b1d54b60757b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    }
+  },
+  "revenueCat": {
+    "apiKeys": {
+      "ios": "appl_laxnyiIDqPHlHhIVDVHhFsdJpqf",
+      "android": "goog_fUTrlqphTiGtFJmwBAHBErLdsXu"
+    }
+  },
+  "questionApi": "https://jstqb-questions.pikacode.workers.dev",
+  "storeKitProducts": {
+    "aiagentstrategist.aias.full": [
+      "aias"
+    ]
+  },
+  "inDevelopment": true,
+  "bundleCheckAllow": [
+    "生成AI"
+  ]
+}
