@@ -19241,8 +19241,8 @@ s=-n*d*(1-Math.exp(-e/d))
 r=o-f
 q=Math.max(B.b.hs(A.a([Math.max(r,12),r+0,o],t.n),B.mS),0.5)
 if(s>q)return a*q/s
-p=Math.min(8,q)
-return s<p?Math.min(a*p/s,Math.max(a,3)):a},
+p=Math.min(10,q)
+return s<p?Math.min(a*p/s,Math.max(a,6)):a},
 cqD(a6,a7,a8,a9,b0){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3={},a4=a8.a,a5=a6?a4-b0.a/2:a4+11
 a3.a=B.as
 for(a4=b0.b,s=b0.a,r=A.N(a7).h("M<1>"),q=r.h("C.E"),p=a8.b,o=t.ZD,n=t.tX,m=a9!=null,l=0;l<6;++l){k=p-(a6?13.5:8)
@@ -74780,14 +74780,14 @@ break
 case 1:return A.k(q,r)}})
 return A.l($async$Cg,r)},
 IN(a){return this.aFV(a)},
-aFV(b3){var s=0,r=A.m(t.LP),q,p=this,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2
-var $async$IN=A.i(function(b5,b6){if(b5===1)return A.j(b6,r)
-for(;;)switch(s){case 0:b1="questions/"+b3+".catalog.json"
+aFV(b4){var s=0,r=A.m(t.LP),q,p=this,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3
+var $async$IN=A.i(function(b6,b7){if(b6===1)return A.j(b7,r)
+for(;;)switch(s){case 0:b2="questions/"+b4+".catalog.json"
 s=3
-return A.e(p.qf(b1),$async$IN)
-case 3:b2=b6
+return A.e(p.qf(b2),$async$IN)
+case 3:b3=b7
 try{o=A.a([],t.mW)
-for(l=t.j,k=J.dt(l.a(b2),t.a),j=k.$ti,k=new A.aO(k,k.gE(0),j.h("aO<aY.E>")),i=t.S,h=t.y,g=t.N,f=p.c,j=j.h("aY.E");k.p();){e=k.d
+for(l=t.j,k=J.dt(l.a(b3),t.a),j=k.$ti,k=new A.aO(k,k.gE(0),j.h("aO<aY.E>")),i=t.S,h=t.y,g=t.N,f=p.c,j=j.h("aY.E");k.p();){e=k.d
 n=e==null?j.a(e):e
 e=n
 d=e.i(0,"isAvailable")
@@ -74813,12 +74813,14 @@ a8=e.i(0,"kLevel")
 a8=typeof a8=="string"&&a8.length!==0?a8:null
 a9=e.i(0,"difficulty")
 a9=typeof a9=="string"&&a9.length!==0?a9:null
-e=A.cH(e,"starterOrder",i)
+b0=A.cH(e,"starterOrder",i)
+e=e.i(0,"caseID")
+e=typeof e=="string"&&e.length!==0?e:null
 if(a3==null)a3=a2?B.jn:B.pK
-J.f3(o,new A.acj(f,a0,a1,c,b,a,"",B.uO,B.ac,"",a2,a3,null,B.ac,a4,a5,a6,a7,a8,a9,e,null))}q=o
+J.f3(o,new A.acj(f,a0,a1,c,b,a,"",B.uO,B.ac,"",a2,a3,null,B.ac,a4,a5,a6,a7,a8,a9,b0,e))}q=o
 s=1
-break}catch(b4){m=A.a3(b4)
-o=A.CL(b1,m,null,"parse")
+break}catch(b5){m=A.a3(b5)
+o=A.CL(b2,m,null,"parse")
 throw A.q(o)}case 1:return A.k(q,r)}})
 return A.l($async$IN,r)},
 zI(a){return this.b6V(a)},
@@ -82568,7 +82570,7 @@ A.bcD.prototype={
 $2(a,b){var s=null,r=this.a,q=r.d,p=q?1.5:0,o=this.b,n=this.c
 if(q){r=r.afc(o,n)
 r=A.b6(s,r,B.o,s,s,new A.aA(B.t,s,s,A.bA(10.5),s,s,s,B.H),s,s,B.aR3,s,B.a7_,s,s,s)}else r=r.afc(o,n)
-return A.hb(B.au,A.dy(new A.bc(!0,r,s),new A.f(0,-b.d*0.06000000000000005/2-(8.5+p))),B.bT,1/0,1/0,s,s)},
+return A.hb(B.au,A.dy(new A.bc(!0,r,s),new A.f(0,-b.d*0.06000000000000005/2-(8.5+p))),B.bT,1/0,1/0,0,0)},
 $S:137}
 A.Zc.prototype={
 t(a){var s=this,r=A.am(a,null,t.w).w,q=r.r,p=s.e
@@ -87738,7 +87740,7 @@ d=d==null?null:d.b
 if(d!=null)l.push(d)
 d=e.x
 h=e.gane()
-n=n?0:10
+n=n?0:14
 g=s.length===0?null:new A.Z(s,new A.aRM(),A.N(s).h("Z<1,x>")).hs(0,B.k0)
 f=A.cQ6(g,d.b,h,e.a,n,e.d,e.e,l)
 s=s.length
@@ -95904,7 +95906,7 @@ if(d)B.b.C(p,A.a([B.cT,A.b6(n,n,B.o,n,n,B.a_z,n,7,n,n,n,n,n,7),B.cT,A.E("\u30a2\
 p=A.an(p,B.q,n,B.dh,B.i,n)
 if(d)l+="\u3001\u30a2\u30c3\u30d7\u30c7\u30fc\u30c8\u304c\u3042\u308a\u307e\u3059"
 o=new A.W(B.eG,A.au(n,n,A.bN(new A.d7(B.z0,p,n),d,!1,n,n,n,!0,n,new A.b52(b,c),0.97),!1,n,n,n,!0,!1,n,n,n,n,n,n,n,n,n,n,n,l,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),n)
-return A.a0(A.a([o,A.E("\u203b 72d09a57 \xb7 20261205_0139",n,n,n,n,n,A.K(k===B.e?B.L:B.K,n,12,B.n),n,n,n)],q),B.q,n,B.f,B.M,B.l)}}
+return A.a0(A.a([o,A.E("\u203b a30445ba \xb7 20261205_0159",n,n,n,n,n,A.K(k===B.e?B.L:B.K,n,12,B.n),n,n,n)],q),B.q,n,B.f,B.M,B.l)}}
 A.b53.prototype={
 $3(a,b,c){return this.a.adC(a,this.b,this.c,b===B.yl)},
 $S:610}
@@ -109299,7 +109301,7 @@ return A.l($async$$1,r)},
 $S:789}
 A.bZD.prototype={
 $1(a){var s=this,r=A.f_(s.a,0,null)
-return new A.M4(r,s.b.b,s.c,new A.bZC(a),new A.awE(),new A.bC0(),s.d,"72d09a57")},
+return new A.M4(r,s.b.b,s.c,new A.bZC(a),new A.awE(),new A.bC0(),s.d,"a30445ba")},
 $S:790}
 A.bZC.prototype={
 $1$refresh(a){return this.a.m($.qE(),t.b0).n3(a)},
@@ -177108,7 +177110,7 @@ B.Yl=new A.C8(null,null,null,null,null,null,null,null,null,null,null,null,null,n
 B.r3=new A.I4(0,"exit")
 B.yj=new A.I4(1,"cancel")
 B.r4=new A.qP(!0,!1,!0,!0)
-B.yk=new A.C9("1.3.1","1","2612050139")
+B.yk=new A.C9("1.3.1","1","2612050159")
 B.ha=new A.og(0,"detached")
 B.cx=new A.og(1,"resumed")
 B.jX=new A.og(2,"inactive")
