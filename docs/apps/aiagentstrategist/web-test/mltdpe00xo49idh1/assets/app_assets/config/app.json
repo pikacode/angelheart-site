@@ -6,12 +6,15 @@
       "latin": "AIエージェント・ストラテジスト",
       "japanese": "試験対策"
     },
+    "homeTitle": "AIエージェント・ストラテジスト",
     "tagline": "読む・解く・試す",
     "startButton": "AI戦略家への一歩を",
     "welcomeMessage": [
       "いっしょに合格を目指しましょう。",
       "読む・解く・試すで、しっかり対策。"
     ],
+    "playStoreID": "ai.angelheart.aiagentstrategist",
+    "playStoreLive": false,
     "appStoreID": "6842883776",
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",
@@ -57,8 +60,8 @@
       "id": "aias",
       "title": "AIエージェント・ストラテジスト",
       "dot": {
-        "light": "#3949AB",
-        "dark": "#7986CB"
+        "light": "#31539B",
+        "dark": "#8BA4DA"
       },
       "exams": [
         "AIAS"
@@ -140,8 +143,8 @@
   },
   "revenueCat": {
     "apiKeys": {
-      "ios": "appl_laxnyiIDqPHlHhIVDVHhFsdJpqf",
-      "android": "goog_fUTrlqphTiGtFJmwBAHBErLdsXu"
+      "ios": "appl_sEQRieaDiDeSwbZpfIaoYjXFxpf",
+      "android": "goog_ksUVttIZcVZVLDsDAgkKkNSAFqh"
     }
   },
   "questionApi": "https://jstqb-questions.pikacode.workers.dev",

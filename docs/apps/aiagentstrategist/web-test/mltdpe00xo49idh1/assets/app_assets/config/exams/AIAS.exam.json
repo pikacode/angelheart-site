@@ -4,17 +4,17 @@
   "chipLabel": "AIAS",
   "name": "AIエージェント・ストラテジスト",
   "japaneseName": "AIエージェント・ストラテジスト",
-  "subtitle": "AICX認定 シラバス Ver.1.3",
+  "subtitle": "AI Agent Strategist",
   "purchaseSubtitle": "AIエージェント・ストラテジスト シラバス Ver.1.3",
   "certificationName": "AIエージェント・ストラテジスト資格",
   "isFree": false,
   "syllabusVersionNote": "公式シラバス Ver.1.3 対応",
   "color": {
-    "light": ["#5C6BC0", "#3949AB"],
-    "dark": ["#7986CB", "#5C6BC0"],
-    "buttonLight": ["#5C6BC0", "#3949AB"],
-    "buttonDark": ["#3949AB", "#283593"],
-    "ink": { "light": "#3949AB", "dark": "#7986CB" }
+    "light": ["#3B64BA", "#31539B"],
+    "dark": ["#8BA4DA", "#6C8CD0"],
+    "buttonLight": ["#3B64BA", "#31539B"],
+    "buttonDark": ["#31539B", "#284480"],
+    "ink": { "light": "#31539B", "dark": "#8BA4DA" }
   },
   "chapterShortNames": { "1": "AIエージェント基礎", "2": "業務の基礎", "3": "データとマネジメント", "4": "ワークフロー設計", "5": "組織設計", "6": "5Dモデル" },
   "chapterSubtitles": { "1": "生成AIとAIエージェントの仕組み", "2": "業務を構造でとらえる", "3": "データ・RAG・ガバナンス", "4": "自動化レベルと設計の型", "5": "人と組織の変え方", "6": "企画から定着までの進め方" },
@@ -27,7 +27,7 @@
   "mockExam": {
     "questionCount": 50,
     "durationMinutes": 90,
-    "passingCount": 35,
+    "passingCount": 33,
     "passRate": { "label": "2026年7月", "percent": 39.8 },
     "preparationDays": 60
   },
