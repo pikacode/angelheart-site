@@ -1,6 +1,6 @@
 {
   "name": "AIエージェント・ストラテジスト",
-  "short_name": "AI戦略家",
+  "short_name": "AI Agent",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#FFFFFF",

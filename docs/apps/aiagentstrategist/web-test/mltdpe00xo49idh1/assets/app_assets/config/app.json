@@ -9,6 +9,7 @@
     "homeTitle": "AIエージェント・ストラテジスト",
     "tagline": "読む・解く・試す",
     "startButton": "AI戦略家への一歩を",
+    "intro": "globe",
     "welcomeMessage": [
       "いっしょに合格を目指しましょう。",
       "読む・解く・試すで、しっかり対策。"
@@ -60,7 +61,7 @@
       "id": "aias",
       "title": "AIエージェント・ストラテジスト",
       "dot": {
-        "light": "#31539B",
+        "light": "#47446F",
         "dark": "#8BA4DA"
       },
       "exams": [
@@ -88,9 +89,14 @@
       "alternateName": "AppIcon-Night"
     },
     {
-      "name": "color",
-      "title": "カラー",
-      "alternateName": "AppIcon-Color"
+      "name": "orbit",
+      "title": "オービット",
+      "alternateName": "AppIcon-Orbit"
+    },
+    {
+      "name": "orbit_night",
+      "title": "オービット・ナイト",
+      "alternateName": "AppIcon-OrbitNight"
     }
   ],
   "sync": {

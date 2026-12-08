@@ -12,7 +12,7 @@
   <script>window.flutterfire_ignore_scripts = ['app-check'];</script>
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="AI戦略家">
+  <meta name="apple-mobile-web-app-title" content="AI Agent">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <link rel="icon" type="image/png" href="favicon.png"/>
@@ -87,7 +87,7 @@
     #boot.loading .dots, #boot.quiet .dots { visibility: hidden; }
     #boot.leaving .dots { opacity: 0; }
     #boot .dots i { width: 8px; height: 8px; border-radius: 50%; animation: boot-dot 1.2s ease-in-out infinite; }
-    #boot .dots i:nth-child(1) { background: #31539B; }
+    #boot .dots i:nth-child(1) { background: #47446F; }
     #boot .dots i:nth-child(2) { background: #8BA4DA; animation-delay: .15s; }
     #boot .dots i:nth-child(3) { background: #8BA4DA; animation-delay: .3s; }
     #boot.wide .dots { gap: calc(10px * var(--k)); }
@@ -99,7 +99,7 @@
     #boot .track { width: min(300px, calc(100vw - 80px)); height: 8px; border-radius: 4px; overflow: hidden; background: rgba(29, 40, 51, 0.08); }
     #boot.dark .track { background: rgba(238, 242, 245, 0.12); }
     #boot .fill { height: 100%; width: 100%; clip-path: inset(0 100% 0 0 round 4px); transition: clip-path .2s linear;
-      background: #31539B; }
+      background: #47446F; }
     #boot.dark .fill { background: #8BA4DA; }
     #boot .line { margin-top: 14px; display: flex; gap: 8px; font-variant-numeric: tabular-nums; }
     #boot.wide { font-size: calc(17px * var(--k)); line-height: calc(24px * var(--k)); }
@@ -127,7 +127,7 @@
         dark = mode.includes('dark') || (!mode.includes('light') && matchMedia('(prefers-color-scheme: dark)').matches);
       } catch (_) {}
       if (dark) root.classList.add('dark');
-      const sprite = {"phone":{"boxW":340}};
+      const sprite = {"phone":{"boxW":372}};
       const stages = {"engine":"起動中","screen":"画面を準備中","settings":"設定を読み込み中","fonts":"文字を読み込み中","syllabus":"シラバスを読み込み中"};
       const hasCtfl = !!(sprite && sprite.phone.cw);
       if (!sprite) img.remove();
