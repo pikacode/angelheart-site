@@ -3,17 +3,17 @@
   "label": "CTFL",
   "name": "Foundation Level",
   "japaneseName": "基礎レベル",
-  "subtitle": "Certified Tester",
-  "purchaseSubtitle": "Certified Tester",
+  "subtitle": "Certified Tester Foundation Level",
+  "purchaseSubtitle": "Certified Tester Foundation Level",
   "certificationName": "Certified Tester Foundation Level",
   "isFree": false,
   "syllabusVersionNote": "JSTQB CTFL v4.0 シラバス対応",
   "color": {
     "light": ["#33A9DD", "#1690C9"],
-    "dark": ["#2AA8E0", "#0A8AC2"],
+    "dark": ["#33A9DD", "#1690C9"],
     "buttonLight": ["#33A9DD", "#1690C9"],
-    "buttonDark": ["#0283B4", "#006899"],
-    "ink": { "light": "#1690C9", "dark": "#2AA8E0" }
+    "buttonDark": ["#33A9DD", "#1690C9"],
+    "ink": { "light": "#1690C9", "dark": "#1690C9" }
   },
   "chapterShortNames": { "1": "基礎", "2": "ライフサイクル", "3": "静的テスト", "4": "テスト技法", "5": "マネジメント", "6": "ツール" },
   "chapterSubtitles": { "3": "レビューと静的解析" },
@@ -30,9 +30,13 @@
     "chapterQuestionCounts": { "1": 8, "2": 6, "3": 4, "4": 11, "5": 9, "6": 2 }
   },
   "free": {
-    "chapters": ["1", "2", "3"],
-    "sections": ["4.1", "5.1", "6.1"],
+    "chapters": ["1"],
+    "sections": ["2.1", "3.1", "4.1", "5.1", "6.1"],
     "labels": {"free": "範囲", "locked": "残りの節"}
   },
-  "answerTypes": ["single"]
+  "answerTypes": ["single"],
+  "formats": [
+    { "key": "knowledge", "label": "知識・理解" },
+    { "key": "calc", "label": "計算・技法", "kLevel": "K3" }
+  ]
 }

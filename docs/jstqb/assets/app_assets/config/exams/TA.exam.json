@@ -10,10 +10,10 @@
   "syllabusVersionNote": "JSTQB CTAL-TA v4.0 シラバス対応",
   "color": {
     "light": ["#3CAEA8", "#398E8A"],
-    "dark": ["#3AAEA7", "#288C86"],
+    "dark": ["#3CAEA8", "#398E8A"],
     "buttonLight": ["#3CAEA8", "#398E8A"],
-    "buttonDark": ["#1F8A84", "#116F6A"],
-    "ink": { "light": "#398E8A", "dark": "#3AAEA7" }
+    "buttonDark": ["#3CAEA8", "#398E8A"],
+    "ink": { "light": "#398E8A", "dark": "#398E8A" }
   },
   "chapterShortNames": { "1": "テストプロセス", "2": "リスクベース", "3": "分析と設計", "4": "品質特性", "5": "欠陥予防" },
   "resources": {
@@ -33,5 +33,9 @@
     "sections": ["2.1", "3.1", "4.1", "5.1"],
     "labels": {"free": "範囲", "locked": "残りの節"}
   },
-  "answerTypes": ["single"]
+  "answerTypes": ["single"],
+  "formats": [
+    { "key": "knowledge", "label": "知識・理解" },
+    { "key": "calc", "label": "計算・技法", "kLevel": "K3" }
+  ]
 }

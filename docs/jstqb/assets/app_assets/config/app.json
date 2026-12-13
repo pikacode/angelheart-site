@@ -61,7 +61,7 @@
       "title": "Foundation Level",
       "dot": {
         "light": "#1C9AD2",
-        "dark": "#2AA8E0"
+        "dark": "#1C9AD2"
       },
       "exams": [
         "CTFL"
@@ -72,7 +72,7 @@
       "title": "Advanced Level",
       "dot": {
         "light": "#3A8D98",
-        "dark": "#3591AB"
+        "dark": "#3A8D98"
       },
       "exams": [
         "TM",
@@ -137,11 +137,11 @@
   ],
   "accentFallback": {
     "light": ["#73A3C7", "#6597BE"],
-    "dark": ["#7CB6E0", "#7CB6E0"],
+    "dark": ["#73A3C7", "#6597BE"],
     "buttonLight": ["#73A3C7", "#6597BE"],
-    "buttonDark": ["#4D7FA2", "#376588"],
-    "ink": { "light": "#2F5F82", "dark": "#B9DDF6" },
-    "solid": { "light": "#5A8FB8", "dark": "#7CB6E0" }
+    "buttonDark": ["#73A3C7", "#6597BE"],
+    "ink": { "light": "#2F5F82", "dark": "#2F5F82" },
+    "solid": { "light": "#5A8FB8", "dark": "#5A8FB8" }
   },
   "glows": {
     "start": {
