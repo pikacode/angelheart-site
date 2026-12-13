@@ -1,0 +1,210 @@
+{
+  "id": "aias-custom-1.3",
+  "examName": "AIAS",
+  "version": "1.3",
+  "language": "ja",
+  "chapters": [
+    {
+      "id": "custom-chapter-1",
+      "number": "1",
+      "title": "生成AIとAIエージェントの基礎",
+      "sections": [
+        {
+          "id": "custom-section-1.1",
+          "number": "1.1",
+          "title": "生成AIの基礎"
+        },
+        {
+          "id": "custom-section-1.2",
+          "number": "1.2",
+          "title": "AIエージェントの定義と構成要素"
+        },
+        {
+          "id": "custom-section-1.3",
+          "number": "1.3",
+          "title": "AIエージェントの起動タイプ"
+        },
+        {
+          "id": "custom-section-1.4",
+          "number": "1.4",
+          "title": "RPAとAIエージェントの違い"
+        },
+        {
+          "id": "custom-section-1.5",
+          "number": "1.5",
+          "title": "エージェントの接続標準MCP"
+        },
+        {
+          "id": "custom-section-1.6",
+          "number": "1.6",
+          "title": "AIエージェント導入の価値"
+        },
+        {
+          "id": "custom-section-1.7",
+          "number": "1.7",
+          "title": "AIエージェントのリスクと対策"
+        },
+        {
+          "id": "custom-section-1.8",
+          "number": "1.8",
+          "title": "生成AIの発展トレンド"
+        }
+      ]
+    },
+    {
+      "id": "custom-chapter-2",
+      "number": "2",
+      "title": "業務の基礎",
+      "sections": [
+        {
+          "id": "custom-section-2.1",
+          "number": "2.1",
+          "title": "業務の構造的理解"
+        },
+        {
+          "id": "custom-section-2.2",
+          "number": "2.2",
+          "title": "BPR（業務改革）の基礎"
+        },
+        {
+          "id": "custom-section-2.3",
+          "number": "2.3",
+          "title": "業務可視化の手法"
+        }
+      ]
+    },
+    {
+      "id": "custom-chapter-3",
+      "number": "3",
+      "title": "AIデータリテラシーとマネジメント",
+      "sections": [
+        {
+          "id": "custom-section-3.1",
+          "number": "3.1",
+          "title": "ナレッジマネジメントの基礎"
+        },
+        {
+          "id": "custom-section-3.2",
+          "number": "3.2",
+          "title": "データの種類と特性"
+        },
+        {
+          "id": "custom-section-3.3",
+          "number": "3.3",
+          "title": "RAGの仕組み"
+        },
+        {
+          "id": "custom-section-3.4",
+          "number": "3.4",
+          "title": "AIガバナンスと法務"
+        },
+        {
+          "id": "custom-section-3.5",
+          "number": "3.5",
+          "title": "AIエージェントが読みやすいデータを作る"
+        },
+        {
+          "id": "custom-section-3.6",
+          "number": "3.6",
+          "title": "AIプロジェクトの進め方"
+        },
+        {
+          "id": "custom-section-3.7",
+          "number": "3.7",
+          "title": "AIプロジェクトの成功の定義"
+        }
+      ]
+    },
+    {
+      "id": "custom-chapter-4",
+      "number": "4",
+      "title": "自動化レベルとワークフロー設計",
+      "sections": [
+        {
+          "id": "custom-section-4.1",
+          "number": "4.1",
+          "title": "自動化レベルの進化論と実務における最適解"
+        },
+        {
+          "id": "custom-section-4.2",
+          "number": "4.2",
+          "title": "ワークフロー設計：トリガーとアクション"
+        },
+        {
+          "id": "custom-section-4.3",
+          "number": "4.3",
+          "title": "ワークフロー設計：変数と条件分岐"
+        },
+        {
+          "id": "custom-section-4.4",
+          "number": "4.4",
+          "title": "コンテキストエンジニアリング概論"
+        }
+      ]
+    },
+    {
+      "id": "custom-chapter-5",
+      "number": "5",
+      "title": "人と組織から考えるAI時代の組織設計",
+      "sections": [
+        {
+          "id": "custom-section-5.1",
+          "number": "5.1",
+          "title": "AIエージェント導入と組織文化の変革"
+        },
+        {
+          "id": "custom-section-5.2",
+          "number": "5.2",
+          "title": "AIエージェント推進の組織類型"
+        },
+        {
+          "id": "custom-section-5.3",
+          "number": "5.3",
+          "title": "人材評価と指標の再設計"
+        },
+        {
+          "id": "custom-section-5.4",
+          "number": "5.4",
+          "title": "チェンジマネジメント"
+        },
+        {
+          "id": "custom-section-5.5",
+          "number": "5.5",
+          "title": "AIエージェント推進者が現場で直面する5つの問いと答え方"
+        }
+      ]
+    },
+    {
+      "id": "custom-chapter-6",
+      "number": "6",
+      "title": "AIエージェントを実装する5Dモデル",
+      "sections": [
+        {
+          "id": "custom-section-6.1",
+          "number": "6.1",
+          "title": "5DモデルStep 1：Discovery"
+        },
+        {
+          "id": "custom-section-6.2",
+          "number": "6.2",
+          "title": "5DモデルStep 2：Definition"
+        },
+        {
+          "id": "custom-section-6.3",
+          "number": "6.3",
+          "title": "5DモデルStep 3：Design"
+        },
+        {
+          "id": "custom-section-6.4",
+          "number": "6.4",
+          "title": "5DモデルStep 4：Development & PoC"
+        },
+        {
+          "id": "custom-section-6.5",
+          "number": "6.5",
+          "title": "5DモデルStep 5：Deployment & Scale"
+        }
+      ]
+    }
+  ]
+}
