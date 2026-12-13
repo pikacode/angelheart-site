@@ -5,16 +5,16 @@
   "name": "生成AIパスポート",
   "japaneseName": "生成AIパスポート",
   "subtitle": "Generative AI Passport 2027",
-  "purchaseSubtitle": "シラバス2027対応",
+  "purchaseSubtitle": "Generative AI Passport 2027",
   "certificationName": "生成AIパスポート",
   "isFree": false,
   "syllabusVersionNote": "生成AIパスポート シラバス2027 対応",
   "color": {
     "light": ["#00A3A3", "#008484"],
-    "dark": ["#1AA3A3", "#008C8C"],
+    "dark": ["#00A3A3", "#008484"],
     "buttonLight": ["#00A3A3", "#008484"],
-    "buttonDark": ["#008484", "#006A6A"],
-    "ink": { "light": "#008484", "dark": "#1AA3A3" }
+    "buttonDark": ["#00A3A3", "#008484"],
+    "ink": { "light": "#008484", "dark": "#008484" }
   },
   "chapterShortNames": { "1": "基礎と歴史", "2": "生成AI", "3": "AIエージェント", "4": "リスク・倫理", "5": "実践と活用事例" },
   "chapterSubtitles": { "1": "AIの仕組みと発展の歩み", "2": "生成AIが動く仕組み", "3": "AIエージェントの仕組みと使い方", "4": "安全に使うためのルール", "5": "仕事での使い方と活用例" },
@@ -37,5 +37,9 @@
     "labels": {"free": "範囲", "locked": "残りの節"}
   },
   "answerTypes": ["single", "multiple"],
-  "practiceModeSwitch": false
+  "practiceModeSwitch": false,
+  "formats": [
+    { "key": "single", "label": "単一選択" },
+    { "key": "multiple", "label": "複数選択", "multipleChoice": true }
+  ]
 }

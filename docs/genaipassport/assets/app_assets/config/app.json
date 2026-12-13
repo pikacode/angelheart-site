@@ -35,8 +35,10 @@
       "shadowOpacity": 0.35,
       "shadowLift": 1.5
     },
-    "startButton": "AIの学習を始めよう",
+    "startButton": "AIの世界へ",
     "welcomeMessage": ["いっしょに合格を目指しましょう。", "読む・解く・試すで、しっかり対策。"],
+    "playStoreID": "ai.angelheart.genaipassport",
+    "playStoreLive": true,
     "appStoreID": "6832014290",
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",
@@ -76,8 +78,8 @@
   "groups": [
     {
       "id": "genai",
-      "title": "生成AIパスポート",
-      "dot": { "light": "#008484", "dark": "#1AA3A3" },
+      "title": "AIエージェント",
+      "dot": { "light": "#008484", "dark": "#008484" },
       "exams": ["GENAI"]
     }
   ],
