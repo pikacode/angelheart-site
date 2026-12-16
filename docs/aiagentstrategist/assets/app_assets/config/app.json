@@ -53,9 +53,7 @@
   "exams": [
     "AIAS"
   ],
-  "brandBooks": [
-    "AIAS"
-  ],
+  "brandBooks": [],
   "groups": [
     {
       "id": "aias",
@@ -81,12 +79,12 @@
   "appIcons": [
     {
       "name": "white",
-      "title": "ギャラクシー",
-      "alternateName": "AppIcon-Classic"
+      "title": "ギャラクシー"
     },
     {
       "name": "night",
-      "title": "ディープスペース"
+      "title": "ディープスペース",
+      "alternateName": "AppIcon-Night"
     },
     {
       "name": "orbit",
