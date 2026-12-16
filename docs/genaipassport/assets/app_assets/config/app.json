@@ -74,7 +74,7 @@
     }
   },
   "exams": ["GENAI"],
-  "brandBooks": ["GENAI"],
+  "brandBooks": [],
   "groups": [
     {
       "id": "genai",
