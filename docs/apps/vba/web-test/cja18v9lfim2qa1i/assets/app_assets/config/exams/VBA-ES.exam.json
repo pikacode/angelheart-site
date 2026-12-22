@@ -1,0 +1,125 @@
+{
+  "id": "VBA-ES",
+  "label": "Excel VBA スタンダード",
+  "chipLabel": "ES",
+  "name": "Excel VBA スタンダード",
+  "japaneseName": "Excel VBA スタンダード",
+  "subtitle": "Excel VBA スタンダード",
+  "purchaseSubtitle": "Excel VBA スタンダード",
+  "certificationName": "VBAエキスパート Excel VBA スタンダード",
+  "isFree": false,
+  "syllabusVersionNote": "公式出題範囲 対応",
+  "color": {
+    "light": [
+      "#1D6F42",
+      "#145232"
+    ],
+    "dark": [
+      "#1D6F42",
+      "#145232"
+    ],
+    "buttonLight": [
+      "#1D6F42",
+      "#145232"
+    ],
+    "buttonDark": [
+      "#1D6F42",
+      "#145232"
+    ],
+    "ink": {
+      "light": "#145232",
+      "dark": "#145232"
+    }
+  },
+  "chapterShortNames": {
+    "1": "プロシージャの連携とFunction",
+    "2": "変数の活用",
+    "3": "ステートメント",
+    "4": "ファイルの操作",
+    "5": "ワークシート関数の利用",
+    "6": "検索とオートフィルター",
+    "7": "データの並べ替え",
+    "8": "テーブルの操作",
+    "9": "エラー対策",
+    "10": "デバッグ"
+  },
+  "resources": {
+    "catalog": "大纲",
+    "syllabus": "大纲",
+    "syllabusPrefix": "VBA-ES",
+    "index": {
+      "official": "../research/VBAエキスパート/VBA-ES_大纲结构.json",
+      "version": "2026"
+    }
+  },
+  "mockExam": {
+    "questionCount": 40,
+    "durationMinutes": 50,
+    "passingCount": 28,
+    "passingOfficial": false,
+    "passRate": {
+      "label": "2019〜2025",
+      "percent": 59
+    },
+    "preparationDays": 60,
+    "chapterQuestionCounts": {
+      "1": 4,
+      "2": 4,
+      "3": 5,
+      "4": 3,
+      "5": 3,
+      "6": 5,
+      "7": 5,
+      "8": 4,
+      "9": 4,
+      "10": 3
+    },
+    "typeField": "sampleType",
+    "typeGroups": {
+      "選択": [
+        "単一選択",
+        "複数選択（2つ選べ）",
+        "コード読解",
+        "表・図を見て答える"
+      ],
+      "手打": [
+        "穴埋め記述"
+      ],
+      "下拉": [
+        "ドロップダウン"
+      ]
+    },
+    "typeQuestionCounts": {
+      "選択": 16,
+      "手打": 23,
+      "下拉": 1
+    }
+  },
+  "free": {
+    "chapters": [
+      "1",
+      "2"
+    ],
+    "sections": [],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの章"
+    }
+  },
+  "answerTypes": [
+    "single",
+    "multiple"
+  ],
+  "practiceModeSwitch": false,
+  "formats": [
+    {
+      "key": "single",
+      "label": "単一選択"
+    },
+    {
+      "key": "multiple",
+      "label": "複数選択",
+      "multipleChoice": true
+    }
+  ]
+}

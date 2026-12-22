@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "appID": "vba",
+  "brand": {
+    "name": {
+      "latin": "VBAエキスパート",
+      "japanese": "試験対策"
+    },
+    "homeTitle": "VBAエキスパート",
+    "tagline": "読む・解く・試す",
+    "startButton": "はじめる",
+    "intro": "globe",
+    "welcomeMessage": [
+      "いっしょに合格を目指しましょう。",
+      "読む・解く・試すで、しっかり対策。"
+    ],
+    "playStoreID": "ai.angelheart.vba",
+    "playStoreLive": false,
+    "appStoreID": "6850702310",
+    "appStoreProviderToken": "129453709",
+    "supportEmail": "support@angelheart.ai",
+    "links": {
+      "privacy": "https://angelheart.ai/apps/vba/privacy/",
+      "terms": "https://angelheart.ai/apps/vba/terms/",
+      "support": "https://angelheart.ai/apps/vba/support/",
+      "webTest": "https://angelheart.ai/apps/vba/web-test/cja18v9lfim2qa1i/"
+    },
+    "termsRevision": 1,
+    "unofficialTitles": [
+      "非公式のアプリです",
+      "問題・解説について",
+      "試験の申込み・最新情報"
+    ],
+    "unofficialMessage": [
+      "本アプリは非公式の学習アプリです。株式会社オデッセイコミュニケーションズおよびMicrosoft Corporationが作成・承認したものではありません。",
+      "問題・解説は、公式の出題範囲をもとに独自に作成したもので、実際の試験問題や公式教材ではありません。",
+      "試験の申込みや最新の情報は、VBAエキスパート公式サイトでご確認ください。"
+    ],
+    "syllabusAbout": {
+      "points": [
+        "公式の教材ではありません。",
+        "範囲は公式の出題範囲と同じです。",
+        "大分類ごとに書き下ろした解説です。"
+      ]
+    },
+    "markPractice": {
+      "text": "変数は使う前にDimで宣言する。",
+      "marked": "Dimで宣言する"
+    }
+  },
+  "exams": [
+    "VBA-EB",
+    "VBA-ES",
+    "VBA-AB",
+    "VBA-AS"
+  ],
+  "brandBooks": [],
+  "groups": [
+    {
+      "id": "excel",
+      "title": "Excel VBA",
+      "dot": {
+        "light": "#1D6F42",
+        "dark": "#1D6F42"
+      },
+      "exams": [
+        "VBA-EB",
+        "VBA-ES"
+      ]
+    },
+    {
+      "id": "access",
+      "title": "Access VBA",
+      "dot": {
+        "light": "#A4373A",
+        "dark": "#A4373A"
+      },
+      "exams": [
+        "VBA-AB",
+        "VBA-AS"
+      ]
+    }
+  ],
+  "entitlements": [
+    {
+      "id": "eb",
+      "exams": [
+        "VBA-EB"
+      ]
+    },
+    {
+      "id": "es",
+      "exams": [
+        "VBA-ES"
+      ]
+    },
+    {
+      "id": "ab",
+      "exams": [
+        "VBA-AB"
+      ]
+    },
+    {
+      "id": "as",
+      "exams": [
+        "VBA-AS"
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "id": "excel",
+      "name": "Excel VBA 2科目",
+      "entitlements": [
+        "eb",
+        "es"
+      ]
+    },
+    {
+      "id": "access",
+      "name": "Access VBA 2科目",
+      "entitlements": [
+        "ab",
+        "as"
+      ]
+    },
+    {
+      "id": "all",
+      "name": "全4科目",
+      "entitlements": [
+        "eb",
+        "es",
+        "ab",
+        "as"
+      ]
+    }
+  ],
+  "appIcons": [
+    {
+      "name": "white",
+      "title": "ギャラクシー"
+    },
+    {
+      "name": "night",
+      "title": "ディープスペース",
+      "alternateName": "AppIcon-Night"
+    },
+    {
+      "name": "orbit",
+      "title": "ワープドライブ",
+      "alternateName": "AppIcon-Orbit"
+    },
+    {
+      "name": "orbit_night",
+      "title": "ブラックホール",
+      "alternateName": "AppIcon-OrbitNight"
+    }
+  ],
+  "sync": {
+    "root": "apps/vba/users/{uid}"
+  },
+  "firebase": {
+    "android": {
+      "apiKey": "AIzaSyDBR8Edsi1tVEkQZeHY1Hmf7OYQ1N0_ZHU",
+      "appId": "1:23389998110:android:3d7e06f67d1251e571320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyBrY_wuvG5ZpDSm8yvPCbWwJ6xTk8IHSgA",
+      "appId": "1:23389998110:web:3cd345bea1a2555771320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    }
+  },
+  "firebaseDev": {
+    "ios": {
+      "apiKey": "AIzaSyDpm-iylFHyWPdK6Q7lfP_iNGRcSl1dt4o",
+      "appId": "1:572734184295:ios:9b678fc01c51c9e1b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app",
+      "iosBundleId": "ai.angelheart.vba",
+      "iosClientId": "572734184295-gt1sdrgs6679g2j5cqjitcuml78hu1q6.apps.googleusercontent.com"
+    },
+    "android": {
+      "apiKey": "AIzaSyBl58BnC71KAdkBIRIOswherr-YdVHBEck",
+      "appId": "1:572734184295:android:8c192898f42128fcb46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyCQYUzbzflqYVdEKUdREMNT5ducXsDwP1A",
+      "appId": "1:572734184295:web:053e31f449308e4eb46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    }
+  },
+  "revenueCat": {
+    "apiKeys": {
+      "ios": "appl_eJOQEPbFGQHAQZHIHUuZkbPxfdG",
+      "android": "goog_TVsGiVTjgNkHELQWKCDYXBNYoZc"
+    }
+  },
+  "questionApi": "https://jstqb-questions.pikacode.workers.dev",
+  "storeKitProducts": {
+    "vba.eb.full": [
+      "eb"
+    ],
+    "vba.es.full": [
+      "es"
+    ],
+    "vba.ab.full": [
+      "ab"
+    ],
+    "vba.as.full": [
+      "as"
+    ],
+    "vba.excel.bundle": [
+      "eb",
+      "es"
+    ],
+    "vba.access.bundle": [
+      "ab",
+      "as"
+    ],
+    "vba.all.bundle": [
+      "eb",
+      "es",
+      "ab",
+      "as"
+    ]
+  },
+  "inDevelopment": true,
+  "bundleCheckAllow": [
+    "生成AI"
+  ],
+  "glows": {
+    "start": {
+      "base": [
+        {
+          "color": "#2DA097",
+          "location": 0
+        },
+        {
+          "color": "#1C8ABB",
+          "location": 0.55
+        },
+        {
+          "color": "#0B88C3",
+          "location": 1
+        }
+      ],
+      "begin": [
+        0.06,
+        -0.75
+      ],
+      "end": [
+        0.94,
+        1.75
+      ],
+      "layers": [
+        {
+          "light": {
+            "color": "#FFFFFF",
+            "opacity": 0.2
+          },
+          "center": [
+            0.3,
+            -0.15
+          ],
+          "radius": [
+            0.5,
+            0.9
+          ],
+          "stop": 0.7
+        },
+        {
+          "light": {
+            "color": "#2EB2EB",
+            "opacity": 0.95
+          },
+          "center": [
+            1,
+            0
+          ],
+          "radius": [
+            0.7,
+            1.6
+          ],
+          "stop": 0.7
+        },
+        {
+          "light": {
+            "color": "#2A8CAC",
+            "opacity": 0.85
+          },
+          "center": [
+            0.44,
+            1.12
+          ],
+          "radius": [
+            0.5,
+            1.4
+          ],
+          "stop": 0.72
+        },
+        {
+          "light": {
+            "color": "#34B4A6",
+            "opacity": 1
+          },
+          "center": [
+            0,
+            0
+          ],
+          "radius": [
+            0.7,
+            1.7
+          ],
+          "stop": 0.62
+        }
+      ],
+      "shadow": {
+        "color": "#0E6E96",
+        "opacity": 0.26,
+        "sameInDark": true
+      }
+    },
+    "excel": {
+      "base": [
+        {
+          "color": "#33A9DD",
+          "location": 0
+        },
+        {
+          "color": "#36778D",
+          "location": 1
+        }
+      ],
+      "begin": [
+        0.3,
+        -0.4
+      ],
+      "end": [
+        0.7,
+        1.4
+      ],
+      "layers": [],
+      "shadow": {
+        "color": "#0E6E96",
+        "opacity": 0.24,
+        "sameInDark": false
+      }
+    },
+    "access": {
+      "base": [
+        {
+          "color": "#33A9DD",
+          "location": 0
+        },
+        {
+          "color": "#398E8A",
+          "location": 1
+        }
+      ],
+      "begin": [
+        0.3,
+        -0.4
+      ],
+      "end": [
+        0.7,
+        1.4
+      ],
+      "layers": [],
+      "shadow": {
+        "color": "#0E6E96",
+        "opacity": 0.24,
+        "sameInDark": false
+      }
+    },
+    "all": {
+      "base": [
+        {
+          "color": "#33A9DD",
+          "location": 0
+        },
+        {
+          "color": "#37859D",
+          "location": 0.5
+        },
+        {
+          "color": "#398E8A",
+          "location": 1
+        }
+      ],
+      "begin": [
+        0.3,
+        -0.4
+      ],
+      "end": [
+        0.7,
+        1.4
+      ],
+      "layers": [],
+      "shadow": {
+        "color": "#1D6178",
+        "opacity": 0.24,
+        "sameInDark": false
+      }
+    }
+  }
+}

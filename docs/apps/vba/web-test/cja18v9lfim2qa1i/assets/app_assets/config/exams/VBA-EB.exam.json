@@ -1,0 +1,125 @@
+{
+  "id": "VBA-EB",
+  "label": "Excel VBA ベーシック",
+  "chipLabel": "EB",
+  "name": "Excel VBA ベーシック",
+  "japaneseName": "Excel VBA ベーシック",
+  "subtitle": "Excel VBA ベーシック",
+  "purchaseSubtitle": "Excel VBA ベーシック",
+  "certificationName": "VBAエキスパート Excel VBA ベーシック",
+  "isFree": false,
+  "syllabusVersionNote": "公式出題範囲 対応",
+  "color": {
+    "light": [
+      "#1D6F42",
+      "#145232"
+    ],
+    "dark": [
+      "#1D6F42",
+      "#145232"
+    ],
+    "buttonLight": [
+      "#1D6F42",
+      "#145232"
+    ],
+    "buttonDark": [
+      "#1D6F42",
+      "#145232"
+    ],
+    "ink": {
+      "light": "#145232",
+      "dark": "#145232"
+    }
+  },
+  "chapterShortNames": {
+    "1": "マクロとVBAの基本",
+    "2": "マクロ記録の使い方",
+    "3": "モジュールとプロシージャの基本",
+    "4": "VBAの構文の基本",
+    "5": "変数と定数の使い方",
+    "6": "セルの指定と操作",
+    "7": "条件分岐と繰り返しの構文",
+    "8": "よく使うVBA関数",
+    "9": "ブックとシートの操作",
+    "10": "マクロの実行方法"
+  },
+  "resources": {
+    "catalog": "大纲",
+    "syllabus": "大纲",
+    "syllabusPrefix": "VBA-EB",
+    "index": {
+      "official": "../research/VBAエキスパート/VBA-EB_大纲结构.json",
+      "version": "2026"
+    }
+  },
+  "mockExam": {
+    "questionCount": 40,
+    "durationMinutes": 50,
+    "passingCount": 28,
+    "passingOfficial": false,
+    "passRate": {
+      "label": "2019〜2025",
+      "percent": 81
+    },
+    "preparationDays": 30,
+    "chapterQuestionCounts": {
+      "1": 4,
+      "2": 4,
+      "3": 2,
+      "4": 4,
+      "5": 4,
+      "6": 6,
+      "7": 4,
+      "8": 6,
+      "9": 5,
+      "10": 1
+    },
+    "typeField": "sampleType",
+    "typeGroups": {
+      "選択": [
+        "単一選択",
+        "複数選択（2つ選べ）",
+        "コード読解",
+        "表・図を見て答える"
+      ],
+      "手打": [
+        "穴埋め記述"
+      ],
+      "下拉": [
+        "ドロップダウン"
+      ]
+    },
+    "typeQuestionCounts": {
+      "選択": 36,
+      "手打": 2,
+      "下拉": 2
+    }
+  },
+  "free": {
+    "chapters": [
+      "1",
+      "2"
+    ],
+    "sections": [],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの章"
+    }
+  },
+  "answerTypes": [
+    "single",
+    "multiple"
+  ],
+  "practiceModeSwitch": false,
+  "formats": [
+    {
+      "key": "single",
+      "label": "単一選択"
+    },
+    {
+      "key": "multiple",
+      "label": "複数選択",
+      "multipleChoice": true
+    }
+  ]
+}

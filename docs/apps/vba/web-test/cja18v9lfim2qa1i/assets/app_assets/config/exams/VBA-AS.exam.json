@@ -1,0 +1,120 @@
+{
+  "id": "VBA-AS",
+  "label": "Access VBA スタンダード",
+  "chipLabel": "AS",
+  "name": "Access VBA スタンダード",
+  "japaneseName": "Access VBA スタンダード",
+  "subtitle": "Access VBA スタンダード",
+  "purchaseSubtitle": "Access VBA スタンダード",
+  "certificationName": "VBAエキスパート Access VBA スタンダード",
+  "isFree": false,
+  "syllabusVersionNote": "公式出題範囲 対応",
+  "color": {
+    "light": [
+      "#A4373A",
+      "#7D2A2C"
+    ],
+    "dark": [
+      "#A4373A",
+      "#7D2A2C"
+    ],
+    "buttonLight": [
+      "#A4373A",
+      "#7D2A2C"
+    ],
+    "buttonDark": [
+      "#A4373A",
+      "#7D2A2C"
+    ],
+    "ink": {
+      "light": "#7D2A2C",
+      "dark": "#7D2A2C"
+    }
+  },
+  "chapterShortNames": {
+    "1": "Access VBA Basic レベルの理解",
+    "2": "変数・配列・ユーザー定義型",
+    "3": "プロシージャ・モジュール",
+    "4": "フォームとレポートの操作",
+    "5": "SQL",
+    "6": "ADOやDAOによるデータベース操作",
+    "7": "応用プログラミング",
+    "8": "トレース能力とデバッグ"
+  },
+  "resources": {
+    "catalog": "大纲",
+    "syllabus": "大纲",
+    "syllabusPrefix": "VBA-AS",
+    "index": {
+      "official": "../research/VBAエキスパート/VBA-AS_大纲结构.json",
+      "version": "2026"
+    }
+  },
+  "mockExam": {
+    "questionCount": 40,
+    "durationMinutes": 60,
+    "passingCount": 28,
+    "passingOfficial": false,
+    "passRate": {
+      "label": "2019〜2025",
+      "percent": 46
+    },
+    "preparationDays": 60,
+    "chapterQuestionCounts": {
+      "1": 7,
+      "2": 8,
+      "3": 5,
+      "4": 4,
+      "5": 6,
+      "6": 5,
+      "7": 2,
+      "8": 3
+    },
+    "typeField": "sampleType",
+    "typeGroups": {
+      "選択": [
+        "単一選択",
+        "複数選択（2つ選べ）",
+        "コード読解",
+        "表・図を見て答える"
+      ],
+      "手打": [
+        "穴埋め記述"
+      ],
+      "下拉": [
+        "ドロップダウン"
+      ]
+    },
+    "typeQuestionCounts": {
+      "選択": 16,
+      "手打": 23,
+      "下拉": 1
+    }
+  },
+  "free": {
+    "chapters": [
+      "1"
+    ],
+    "sections": [],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの章"
+    }
+  },
+  "answerTypes": [
+    "single",
+    "multiple"
+  ],
+  "practiceModeSwitch": false,
+  "formats": [
+    {
+      "key": "single",
+      "label": "単一選択"
+    },
+    {
+      "key": "multiple",
+      "label": "複数選択",
+      "multipleChoice": true
+    }
+  ]
+}
