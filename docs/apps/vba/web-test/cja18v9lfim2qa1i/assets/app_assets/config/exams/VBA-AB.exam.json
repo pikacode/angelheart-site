@@ -111,13 +111,23 @@
   "practiceModeSwitch": false,
   "formats": [
     {
-      "key": "single",
-      "label": "単一選択"
-    },
-    {
       "key": "multiple",
       "label": "複数選択",
       "multipleChoice": true
+    },
+    {
+      "key": "typed",
+      "label": "穴埋め記述",
+      "sampleType": "穴埋め記述"
+    },
+    {
+      "key": "dropdown",
+      "label": "ドロップダウンリスト",
+      "sampleType": "ドロップダウン"
+    },
+    {
+      "key": "single",
+      "label": "単一選択"
     }
   ]
 }
