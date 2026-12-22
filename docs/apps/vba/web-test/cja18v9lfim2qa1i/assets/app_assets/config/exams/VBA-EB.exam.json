@@ -11,24 +11,24 @@
   "syllabusVersionNote": "公式出題範囲 対応",
   "color": {
     "light": [
-      "#1D6F42",
-      "#145232"
+      "#4A8CC7",
+      "#2F6DA6"
     ],
     "dark": [
-      "#1D6F42",
-      "#145232"
+      "#4A8CC7",
+      "#2F6DA6"
     ],
     "buttonLight": [
-      "#1D6F42",
-      "#145232"
+      "#4A8CC7",
+      "#2F6DA6"
     ],
     "buttonDark": [
-      "#1D6F42",
-      "#145232"
+      "#4A8CC7",
+      "#2F6DA6"
     ],
     "ink": {
-      "light": "#145232",
-      "dark": "#145232"
+      "light": "#2F6DA6",
+      "dark": "#2F6DA6"
     }
   },
   "chapterShortNames": {

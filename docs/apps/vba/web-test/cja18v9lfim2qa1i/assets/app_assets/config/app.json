@@ -60,8 +60,8 @@
       "id": "excel",
       "title": "Excel VBA",
       "dot": {
-        "light": "#1D6F42",
-        "dark": "#1D6F42"
+        "light": "#2F6DA6",
+        "dark": "#2F6DA6"
       },
       "exams": [
         "VBA-EB",
@@ -72,8 +72,8 @@
       "id": "access",
       "title": "Access VBA",
       "dot": {
-        "light": "#A4373A",
-        "dark": "#A4373A"
+        "light": "#2A7F72",
+        "dark": "#2A7F72"
       },
       "exams": [
         "VBA-AB",
