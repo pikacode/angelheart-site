@@ -1,6 +1,7 @@
 {
  "appId": "genaipassport",
  "questions": {},
+ "essays": [],
  "catalogs": [
   "GENAI"
  ]

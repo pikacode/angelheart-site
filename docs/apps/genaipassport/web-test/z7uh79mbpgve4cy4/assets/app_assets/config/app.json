@@ -8,6 +8,7 @@
     },
     "tagline": "読む・解く・試す",
     "intro": "passport",
+    "introRevision": 1,
     "networkMark": "logo3",
     "productIcon": "brandMark",
     "purchaseStamp": {
@@ -35,8 +36,10 @@
       "shadowOpacity": 0.35,
       "shadowLift": 1.5
     },
-    "startButton": "AIの学習を始めよう",
+    "startButton": "AIの世界へ",
     "welcomeMessage": ["いっしょに合格を目指しましょう。", "読む・解く・試すで、しっかり対策。"],
+    "playStoreID": "ai.angelheart.genaipassport",
+    "playStoreLive": true,
     "appStoreID": "6832014290",
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",
@@ -46,23 +49,23 @@
       "support": "https://angelheart.ai/apps/genaipassport/support/",
       "webTest": "https://angelheart.ai/apps/genaipassport/web-test/z7uh79mbpgve4cy4/"
     },
-    "termsRevision": 1,
+    "termsRevision": 2,
     "unofficialTitles": [
       "非公式のアプリです",
       "問題・解説について",
       "試験の申込み・最新情報"
     ],
     "unofficialMessage": [
-      "本アプリは個人が開発した非公式の学習アプリです。一般社団法人生成AI活用普及協会（GUGA）が作成・承認したものではありません。",
+      "本アプリは Hoshino Hikari Software Inc. が開発した非公式の学習アプリです。一般社団法人生成AI活用普及協会（GUGA）が作成・承認したものではありません。",
       "問題・解説・シラバス解説は、公式シラバスの学習目標をもとに独自に作成したもので、実際の試験問題や公式教材ではありません。",
       "試験の申込みや最新の情報は、生成AIパスポート公式サイトでご確認ください。"
     ],
     "syllabusAbout": {
       "points": [
-        "GUGA公式の教材ではありません。",
-        "知識の範囲は公式シラバスと同じです。",
+        "GUGA公式の教材では【ありません】。",
+        "知識の範囲は【公式シラバスと同じ】です。",
         "公式シラバスの項目ごとに書き下ろした解説です。",
-        "各節の最後に試験の要点があります。",
+        "各節の最後に【試験の要点】があります。",
         "問題も公式の内容をもとに作っています。"
       ]
     },
@@ -72,12 +75,12 @@
     }
   },
   "exams": ["GENAI"],
-  "brandBooks": ["GENAI"],
+  "brandBooks": [],
   "groups": [
     {
       "id": "genai",
-      "title": "生成AIパスポート",
-      "dot": { "light": "#008484", "dark": "#1AA3A3" },
+      "title": "AIエージェント",
+      "dot": { "light": "#008484", "dark": "#008484" },
       "exams": ["GENAI"]
     }
   ],
