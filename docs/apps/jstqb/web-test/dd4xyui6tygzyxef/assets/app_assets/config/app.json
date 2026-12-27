@@ -7,6 +7,7 @@
       "japanese": "試験対策"
     },
     "tagline": "読む・解く・試す",
+    "floorsPrelude": true,
     "appStoreID": "6811751328",
     "appStoreProviderToken": "129453709",
     "playStoreID": "ai.angelheart.jstqb",
@@ -20,23 +21,23 @@
       "webShare": "https://angelheart.ai/jstqb",
       "webTest": "https://angelheart.ai/apps/jstqb/web-test/dd4xyui6tygzyxef/"
     },
-    "termsRevision": 2,
+    "termsRevision": 3,
     "unofficialTitles": [
       "非公式のアプリです",
       "問題・解説について",
       "試験の申込み・最新情報"
     ],
     "unofficialMessage": [
-      "本アプリは個人が開発した非公式の学習アプリです。JSTQB・ISTQBおよび関係団体が作成・承認したものではありません。",
+      "本アプリは Hoshino Hikari Software Inc. が開発した非公式の学習アプリです。JSTQB・ISTQBおよび関係団体が作成・承認したものではありません。",
       "問題・解説・シラバス解説は、各シラバスの学習目標をもとに独自に作成したもので、実際の試験問題や公式教材ではありません。",
       "試験の申込みや最新の情報は、JSTQB公式サイトでご確認ください。"
     ],
     "syllabusAbout": {
       "points": [
-        "JSTQB公式の教材ではありません。",
-        "知識の範囲は公式と同じです。",
+        "JSTQB公式の教材では【ありません】。",
+        "知識の範囲は【公式と同じ】です。",
         "公式シラバスを読みやすくした解説です。",
-        "各節の最後に試験の要点があります。",
+        "各節の最後に【試験の要点】があります。",
         "問題も公式の内容をもとに作っています。"
       ]
     },
@@ -127,7 +128,7 @@
     },
     {
       "id": "ctfl_ta_tm",
-      "name": "全3科目",
+      "name": "全3科目", "sukimaName": "JSTQB 全3科目",
       "entitlements": [
         "ctfl",
         "tm",
@@ -238,11 +239,11 @@
     "ctfl_tm": {
       "base": [
         {
-          "color": "#33A9DD",
+          "color": "#1D9BCE",
           "location": 0
         },
         {
-          "color": "#36778D",
+          "color": "#23667B",
           "location": 1
         }
       ],
@@ -264,11 +265,11 @@
     "ctfl_ta": {
       "base": [
         {
-          "color": "#33A9DD",
+          "color": "#1D9BCE",
           "location": 0
         },
         {
-          "color": "#398E8A",
+          "color": "#227C78",
           "location": 1
         }
       ],
@@ -290,11 +291,11 @@
     "ta_tm": {
       "base": [
         {
-          "color": "#3792AC",
+          "color": "#21819B",
           "location": 0
         },
         {
-          "color": "#398E8A",
+          "color": "#227C78",
           "location": 1
         }
       ],
@@ -316,15 +317,15 @@
     "ctfl_ta_tm": {
       "base": [
         {
-          "color": "#33A9DD",
+          "color": "#1D9BCE",
           "location": 0
         },
         {
-          "color": "#37859D",
+          "color": "#22748B",
           "location": 0.5
         },
         {
-          "color": "#398E8A",
+          "color": "#227C78",
           "location": 1
         }
       ],
