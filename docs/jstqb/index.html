@@ -182,7 +182,7 @@
         if (hasCtfl) {
           const sp = sprite.phone, s = iw / sp.w;
           Object.assign(ctfl.style, { width: sp.cw * s + 'px', height: sp.ch * s + 'px', left: left + sp.x * s + 'px', top: top + sp.y * s + 'px',
-            transformOrigin: sp.px * s + 'px ' + sp.py * s + 'px' });
+            transformOrigin: sp.px * s + 'px ' + sp.py * s + 'px', transform: 'rotate(-9deg)' });
         }
         const below = cy + half + 16 * (isWide ? Math.min(1, w / 1180, h / 820) : 1);
         progress.style.top = below + 'px';
@@ -199,21 +199,20 @@
         root.classList.add('quiet');
         setTimeout(() => {
           root.classList.remove('quiet');
-          if (!closing && !root.classList.contains('loading')) setTimeout(fall, 300);
+          if (!closing && !root.classList.contains('loading')) setTimeout(lift, 300);
         }, 500);
       }
       setTimeout(() => { if (!closing) root.classList.add('waiting'); }, 2000);
-      function fall() {
+      function lift() {
         if (closing || !hasCtfl || !ctfl.animate) return;
-        const at = (deg, ms, easing) => ({ transform: 'rotate(' + deg + 'deg)', offset: ms / 1140, easing });
+        const at = (deg, ms, easing) => ({ transform: 'rotate(' + deg + 'deg)', offset: ms / 920, easing });
         ctfl.animate([
-          at(0, 0, 'cubic-bezier(.5, 0, .9, .4)'),
-          at(-9, 550, 'cubic-bezier(.2, .6, .4, 1)'),
-          at(-5.5, 750, 'cubic-bezier(.5, 0, .9, .5)'),
-          at(-9, 920, 'cubic-bezier(.2, .6, .4, 1)'),
-          at(-8, 1040, 'cubic-bezier(.5, 0, .9, .5)'),
-          at(-9, 1140, 'linear'),
-        ], { duration: 1140, fill: 'forwards' });
+          at(-9, 0, 'cubic-bezier(.2, .6, .4, 1)'),
+          at(-1.5, 320, 'cubic-bezier(.5, 0, .9, .4)'),
+          at(-9, 620, 'cubic-bezier(.2, .6, .4, 1)'),
+          at(-6.8, 780, 'cubic-bezier(.5, 0, .9, .5)'),
+          at(-9, 920, 'linear'),
+        ], { duration: 920, fill: 'forwards' });
       }
       function show() {
         if (!total) return;
