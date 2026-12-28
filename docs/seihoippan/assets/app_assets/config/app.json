@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "appID": "seihoippan",
+  "brand": {
+    "intro": "tree",
+    "introRevision": 3,
+    "name": {
+      "latin": "生保一般課程",
+      "japanese": "試験対策"
+    },
+    "tagline": "読む・解く・試す",
+    "welcomeMessage": [
+      "さっそく学習を始めましょう。"
+    ],
+    "appStoreID": "6851181723",
+    "appStoreProviderToken": "129453709",
+    "supportEmail": "support@angelheart.ai",
+    "links": {
+      "privacy": "https://angelheart.ai/privacy/",
+      "terms": "https://angelheart.ai/terms/",
+      "support": "https://angelheart.ai/support/",
+      "webTest": "https://angelheart.ai/apps/seihoippan/web-test/komkvluvapx9i29f/"
+    },
+    "termsRevision": 1,
+    "unofficialTitles": [
+      "非公式のアプリです",
+      "問題・解説について",
+      "試験の申込み・最新情報"
+    ],
+    "unofficialMessage": [
+      "本アプリは非公式の学習アプリです。一般社団法人生命保険協会が作成・承認したものではありません。",
+      "問題・解説は法令などの公開資料をもとに独自に作成したもので、実際の試験問題や公式教材ではありません。",
+      "試験の申込みや最新の情報は、一般社団法人生命保険協会の公式サイトでご確認ください。"
+    ],
+    "syllabusAbout": {
+      "points": [
+        "公式の教材では【ありません】。",
+        "法令などの公開資料をもとに書き下ろした解説です。"
+      ]
+    },
+    "markPractice": {
+      "text": "生命保険は、相互扶助の仕組みで成り立っている。",
+      "marked": "相互扶助の仕組み"
+    }
+  },
+  "exams": [
+    "SEIHO"
+  ],
+  "brandBooks": [],
+  "groups": [
+    {
+      "id": "seiho",
+      "title": "一般課程試験",
+      "dot": {
+        "light": "#CF7A8F",
+        "dark": "#CF7A8F"
+      },
+      "exams": [
+        "SEIHO"
+      ]
+    }
+  ],
+  "entitlements": [
+    {
+      "id": "seiho",
+      "exams": [
+        "SEIHO"
+      ],
+      "chipLabel": "LI"
+    }
+  ],
+  "bundles": [],
+  "appIcons": [
+    {
+      "name": "color",
+      "title": "カラー"
+    },
+    {
+      "name": "night",
+      "title": "ナイト",
+      "alternateName": "AppIcon-Night"
+    },
+    {
+      "name": "simple",
+      "title": "シンプル",
+      "alternateName": "AppIcon-Simple"
+    },
+    {
+      "name": "simple_night",
+      "title": "シンプルナイト",
+      "alternateName": "AppIcon-SimpleNight"
+    }
+  ],
+  "sync": {
+    "root": "apps/seihoippan/users/{uid}"
+  },
+  "firebase": {
+    "android": {
+      "apiKey": "AIzaSyDBR8Edsi1tVEkQZeHY1Hmf7OYQ1N0_ZHU",
+      "appId": "1:23389998110:android:1be0f37284475fdd71320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyBrY_wuvG5ZpDSm8yvPCbWwJ6xTk8IHSgA",
+      "appId": "1:23389998110:web:6ed7275a84662d7971320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    }
+  },
+  "firebaseDev": {
+    "ios": {
+      "apiKey": "AIzaSyDpm-iylFHyWPdK6Q7lfP_iNGRcSl1dt4o",
+      "appId": "1:572734184295:ios:727991e0983bc64ab46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app",
+      "iosBundleId": "ai.angelheart.seihoippan",
+      "iosClientId": "572734184295-kavc29afvkcqaboj51fbd2m9liso0efu.apps.googleusercontent.com"
+    },
+    "android": {
+      "apiKey": "AIzaSyBl58BnC71KAdkBIRIOswherr-YdVHBEck",
+      "appId": "1:572734184295:android:7daba1264e6bbee0b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyCQYUzbzflqYVdEKUdREMNT5ducXsDwP1A",
+      "appId": "1:572734184295:web:bae081e742f1e159b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    }
+  },
+  "revenueCat": {
+    "apiKeys": {
+      "ios": "appl_uxKmmdgxaFvZfVPQrBHavdqRnXU",
+      "android": "goog_qzeapYsPImbxfSCxHGzMSVIJtYD"
+    }
+  },
+  "questionApi": "https://jstqb-questions.pikacode.workers.dev",
+  "storeKitProducts": {
+    "seihoippan.seiho.full": [
+      "seiho"
+    ]
+  }
+}
