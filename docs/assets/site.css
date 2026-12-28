@@ -77,6 +77,12 @@ li + li { margin-top: 6px; }
 li::marker { color: var(--tertiary); }
 a { color: var(--accent); overflow-wrap: anywhere; text-underline-offset: 3px; }
 .note { color: var(--secondary); font-size: 14px; }
+/* 参考资料长清单，默认折叠 */
+.sources { font-size: 14px; line-height: 1.7; }
+.sources summary { color: var(--accent); font-size: 15px; font-weight: 600; cursor: pointer; }
+.sources h3 { margin: 24px 0 4px; font-size: 15px; }
+.sources h4 { margin: 16px 0 4px; font-size: 14px; font-weight: 600; }
+.sources p { margin-bottom: 0; color: var(--secondary); }
 .links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 20px; }
 .links a { font-weight: 600; text-decoration: none; }
 .links a::after { content: " →"; }
