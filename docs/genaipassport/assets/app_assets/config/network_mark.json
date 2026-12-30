@@ -1,17 +1,17 @@
 {
   "tab": {
     "nodes": [
-      {"id": "o", "x": 3.25, "y": 9.44, "r": 3.024, "hollow": false, "color": "#0E1A22"},
-      {"id": "h1", "x": 13.79, "y": 3.59, "r": 2.408, "hollow": true, "color": "#2E9E9A"},
-      {"id": "h3", "x": 10.17, "y": 21.41, "r": 2.016, "hollow": true, "color": "#2E9E9A"},
-      {"id": "h2", "x": 11.44, "y": 12.21, "r": 2.128, "hollow": false, "color": "#F0A800"},
-      {"id": "a1", "x": 21.75, "y": 9.07, "r": 2.016, "hollow": false, "color": "#008484"},
-      {"id": "a2", "x": 20.01, "y": 18.86, "r": 2.352, "hollow": false, "color": "#008484"}
+      {"id": "o", "x": 3.61, "y": 8.5, "r": 2.99, "hollow": false, "color": "#1F3A24"},
+      {"id": "h1", "x": 15.26, "y": 2.93, "r": 1.99, "hollow": true, "color": "#45B649"},
+      {"id": "h3", "x": 9.6, "y": 22, "r": 2.37, "hollow": true, "color": "#45B649"},
+      {"id": "h2", "x": 12.54, "y": 12.16, "r": 2.62, "hollow": false, "color": "#FFC22E"},
+      {"id": "a1", "x": 22.29, "y": 9.09, "r": 1.87, "hollow": false, "color": "#5B45AE"},
+      {"id": "a2", "x": 19.38, "y": 19.33, "r": 2.18, "hollow": false, "color": "#5B45AE"}
     ],
-    "baseAngle": 89,
-    "angle": 87,
+    "baseAngle": 0,
+    "angle": 0,
     "stickWidth": 1.1,
-    "stickColor": "#969695",
+    "stickColor": "#2F9C8C",
     "hollowWidth": 1.3,
     "knockout": 0.4,
     "idleEdges": [["h1", "o"], ["h3", "o"]],
@@ -26,37 +26,41 @@
   },
   "model": {
     "nodes": [
-      {"id": "a1", "x": 377.2, "y": -148.6, "z": -59.7, "r": 60.0, "fill": "k2"},
-      {"id": "a2", "x": 217.1, "y": 212.2, "z": 136.2, "r": 62.5, "fill": "k2"},
-      {"id": "h1", "x": 15.7, "y": -319.5, "z": -169.3, "r": 62.5, "fill": "k3"},
-      {"id": "h2", "x": -49.8, "y": -4.9, "z": 434.6, "r": 60.0, "fill": "acc"},
-      {"id": "h3", "x": -103.9, "y": 290.3, "z": -300.9, "r": 62.5, "fill": "k3"},
-      {"id": "o", "x": -379.1, "y": -111.3, "z": 8.0, "r": 77.5, "fill": "k1"}
+      {"id": "o", "x": -343.3, "y": -101.1, "z": 2.5, "r": 73, "fill": "k1", "team": 0},
+      {"id": "h2", "x": -36.9, "y": -2, "z": 405.1, "r": 67, "fill": "acc", "team": 1},
+      {"id": "h3", "x": -89.5, "y": 274.9, "z": -285.9, "r": 59, "fill": "k3", "team": 1},
+      {"id": "a1", "x": 361, "y": -137.9, "z": -58.4, "r": 59, "fill": "k2", "team": 0},
+      {"id": "h1", "x": -21.4, "y": -285.9, "z": -157.2, "r": 59, "fill": "k3", "team": 1},
+      {"id": "a2", "x": 162.5, "y": 215, "z": 130.4, "r": 59, "fill": "k2", "team": 0}
     ],
     "edges": [["a1", "h1"], ["a1", "h3"], ["a2", "h1"], ["a2", "h2"], ["a2", "h3"], ["h1", "o"], ["h2", "o"], ["h3", "o"], ["a1", "h2"]],
     "sphereFills": {
-      "k1": {"colors": ["#6D7869", "#283922", "#172114"], "mid": 0.55},
-      "k2": {"colors": ["#786EAB", "#392A84", "#21184D"], "mid": 0.55},
-      "k3": {"colors": ["#85D284", "#4BBD4A", "#2C6E2B"], "mid": 0.5},
-      "acc": {"colors": ["#F5C455", "#F0A805", "#8B6103"], "mid": 0.5}
+      "k1": ["#36502F", "#101F0F"],
+      "k2": ["#6A57B0", "#332376"],
+      "k3": ["#74D16C", "#32923F"],
+      "acc": ["#FFCB3D", "#E29C0A"]
+    },
+    "dynamics": {
+      "pull": 81.125, "far": 0.3, "push": 49.901, "like": 1.629, "hard": 12, "gap": 40, "wall": 480, "home": 0.013, "massPow": 3.061, "kick": 1.41, "speed": 0.944,
+      "start": {"o": [38, -30, 34], "h2": [-44, 30, 26], "h3": [30, 46, -38], "a1": [-36, -44, 40], "h1": [52, 20, -46], "a2": [-40, 52, 44]}
     },
     "stickEdge": ["#7C8989", "#BFC5C5"],
     "stickBase": ["#BFD3D3", "#DDE6E6"],
     "shadow": "#102F3D",
-    "stickWidth": 22,
-    "focal": 1050,
-    "spinMs": 24000,
+    "stickWidth": 23,
+    "focal": 1150,
+    "centerY": 345,
+    "spinMs": 36000,
     "pitch": 16,
-    "spinVary": 0.6,
+    "spinVary": 0.25,
     "turnAngle": 45,
     "turnSwing": 60,
-    "turnMs": 17000,
+    "turnMs": 26000,
     "tap": {"holdMs": 500, "zoom": 3, "zoomMs": 600, "unfoldDelayMs": 0, "bigMs": 4000, "backMs": 600},
     "shadowOpacity": 0.2,
     "shadowSize": 0.85,
     "shadowHeight": 67,
     "shadowY": 930,
-    "shadowBottom": 44,
-    "shadowGap": 28
+    "shadowBottom": 44
   }
 }
