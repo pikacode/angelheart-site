@@ -1,0 +1,199 @@
+{
+  "id": "SDAI-LAW",
+  "label": "法律",
+  "chipLabel": "法律",
+  "name": "法律単位",
+  "japaneseName": "法律単位",
+  "subtitle": "Law Unit",
+  "purchaseSubtitle": "損保大学課程 専門コース 法律",
+  "certificationName": "損保大学課程 専門コース",
+  "isFree": false,
+  "syllabusVersionNote": "2026年版 対応",
+  "color": {
+    "light": [
+      "#8D76B3",
+      "#6A548E"
+    ],
+    "dark": [
+      "#8D76B3",
+      "#6A548E"
+    ],
+    "buttonLight": [
+      "#8D76B3",
+      "#6A548E"
+    ],
+    "buttonDark": [
+      "#8D76B3",
+      "#6A548E"
+    ],
+    "ink": {
+      "light": "#6A548E",
+      "dark": "#8D76B3"
+    }
+  },
+  "chapterShortNames": {},
+  "chapterSubtitles": {},
+  "resources": {
+    "catalog": "../損保大学課程/大纲",
+    "syllabus": "../損保大学課程/大纲",
+    "syllabusPrefix": "SDAI-LAW",
+    "index": {
+      "official": "../research/損保大学課程/大纲结构_SDAI-LAW.json",
+      "version": "2026"
+    }
+  },
+  "hidden": {
+    "practiceModeSwitch": "题库没有补充题，切了也一样",
+    "formats": "题库只有一种题型",
+    "passingInfo": "合格线是官方公布的，不用说明"
+  },
+  "mockExam": {
+    "questionCount": 30,
+    "durationMinutes": 80,
+    "passingCount": 21,
+    "passingOfficial": true,
+    "chapterQuestionCounts": {
+      "1": 5,
+      "2": 7,
+      "3": 4,
+      "4": 2,
+      "5": 2,
+      "6": 5,
+      "7": 5
+    },
+    "levelQuestionCounts": {
+      "K1": 5,
+      "K2": 16,
+      "K3": 9
+    },
+    "passRate": {
+      "label": "非公表",
+      "percent": 0
+    },
+    "preparationDays": 30
+  },
+  "free": {
+    "chapters": [
+      "1"
+    ],
+    "sections": [
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "3.1",
+      "4.1",
+      "5.1",
+      "6.1",
+      "7.1"
+    ],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの節"
+    }
+  },
+  "calculator": false,
+  "answerTypes": [
+    "single"
+  ],
+  "practiceModeSwitch": false,
+  "examInfo": {
+    "sections": [
+      {
+        "title": "どんな試験？",
+        "items": [
+          "損保一般試験に合格した募集人が、知識をさらに深めるための試験です。",
+          "専門コースには、法律単位と税務単位があります。",
+          "会場のパソコンで受けるCBT方式です。"
+        ]
+      },
+      {
+        "title": "問題数と合格ラインは？",
+        "items": [
+          "合格ラインは、法律単位が105点、税務単位が70点です。"
+        ],
+        "after": [
+          "本試験では、採点されない問題が1問加わります。法律単位は31問、税務単位は21問です。",
+          "試験中、画面にテキストと電卓は表示されません。",
+          "続けて受けるとき、終わった単位には戻れません。"
+        ],
+        "table": {
+          "header": [
+            "単位",
+            "時間",
+            "問題数",
+            "満点"
+          ],
+          "rows": [
+            [
+              "法律",
+              "80分",
+              "30問",
+              "150点"
+            ],
+            [
+              "税務",
+              "60分",
+              "20問",
+              "100点"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "受験手数料は？",
+        "items": [
+          "どれも税込です。"
+        ],
+        "after": [
+          "まとめて申し込めるのは、同じ日に続けて受けるときだけです。"
+        ],
+        "table": {
+          "header": [
+            "受け方",
+            "受験手数料"
+          ],
+          "rows": [
+            [
+              "法律単位だけ",
+              "5,100円"
+            ],
+            [
+              "税務単位だけ",
+              "2,700円"
+            ],
+            [
+              "両方をまとめて",
+              "6,100円"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "いつ受けられる？",
+        "items": [
+          "月曜から土曜に受けられます。祝日と年末年始は休みです。",
+          "申し込みは試験日の90日前からです。募集人・資格情報システムで申し込みます。",
+          "当日は受験票と本人確認書類が必要です。遅刻や欠席をしても、受験手数料は戻りません。"
+        ]
+      },
+      {
+        "title": "結果はいつ？",
+        "items": [
+          "受験日の3営業日後の翌日から、申し込みサイトで確認できます。"
+        ]
+      },
+      {
+        "title": "このアプリで決めていること",
+        "items": [
+          "模試の問題数・時間・合格点は、公表されている内容に合わせています（採点対象外の問題は含みません）。",
+          "分野ごと・出題形式ごとの問題数は公表されていないため、このアプリが独自に決めたものです。"
+        ]
+      }
+    ],
+    "officialUrl": "https://www.sonpo-dairiten.jp/daigaku/index.html",
+    "note": "このアプリは、日本損害保険協会とは関係のない非公式アプリです。"
+  },
+  "bookLabel": "法律"
+}

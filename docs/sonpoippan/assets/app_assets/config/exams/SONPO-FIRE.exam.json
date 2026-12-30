@@ -1,0 +1,218 @@
+{
+  "id": "SONPO-FIRE",
+  "label": "火災",
+  "chipLabel": "火災",
+  "name": "火災保険単位",
+  "japaneseName": "火災保険単位",
+  "subtitle": "Fire Insurance",
+  "purchaseSubtitle": "損保一般試験 火災保険単位",
+  "certificationName": "損保一般試験",
+  "isFree": false,
+  "syllabusVersionNote": "2026年4月版テキストの範囲 対応",
+  "color": {
+    "light": [
+      "#E57C4C",
+      "#BA5329"
+    ],
+    "dark": [
+      "#E57C4C",
+      "#BA5329"
+    ],
+    "buttonLight": [
+      "#E57C4C",
+      "#BA5329"
+    ],
+    "buttonDark": [
+      "#E57C4C",
+      "#BA5329"
+    ],
+    "ink": {
+      "light": "#BA5329",
+      "dark": "#BA5329"
+    },
+    "wrong": {
+      "light": "#2B333D",
+      "dark": "#C9CFD8"
+    }
+  },
+  "chapterShortNames": {},
+  "chapterSubtitles": {},
+  "resources": {
+    "catalog": "大纲",
+    "syllabus": "大纲",
+    "syllabusPrefix": "SONPO-FIRE",
+    "index": {
+      "official": "../research/損保一般試験/大纲结构_SONPO-FIRE.json",
+      "version": "2026"
+    }
+  },
+  "hidden": {
+    "practiceModeSwitch": "待定：题库有补充题，关掉的原因没有记录",
+    "passingInfo": "合格线是官方公布的，不用说明"
+  },
+  "mockExam": {
+    "questionCount": 20,
+    "durationMinutes": 40,
+    "passingCount": 14,
+    "preparationDays": 60,
+    "chapterQuestionCounts": {
+      "1": 9,
+      "2": 5,
+      "3": 5,
+      "4": 1
+    },
+    "typeField": "sampleType",
+    "typeQuestionCounts": {
+      "○×": 10,
+      "単一選択": 10
+    },
+    "passingOfficial": true
+  },
+  "free": {
+    "chapters": [],
+    "sections": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "3.1",
+      "4.1"
+    ],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの節"
+    }
+  },
+  "calculator": false,
+  "answerTypes": [
+    "single"
+  ],
+  "practiceModeSwitch": false,
+  "formats": [
+    {
+      "key": "truefalse",
+      "label": "○×",
+      "sampleType": "○×"
+    },
+    {
+      "key": "single",
+      "label": "択一"
+    }
+  ],
+  "examInfo": {
+    "sections": [
+      {
+        "title": "どんな試験？",
+        "items": [
+          "損害保険の代理店登録や募集人の届出をする人、すでに届出をした人が受ける試験です。",
+          "基礎単位と、3つの商品単位（自動車保険・火災保険・傷害疾病保険）があります。合格は単位ごとです。",
+          "基礎単位に合格しないと、代理店登録や募集人の届出ができません。",
+          "取り扱う保険に合わせて、原則として商品単位の合格も必要です。",
+          "会場のパソコンで受けるCBT方式です。"
+        ]
+      },
+      {
+        "title": "問題数と合格ラインは？",
+        "items": [
+          "どの単位も100点満点で、70点以上が合格です。"
+        ],
+        "after": [
+          "商品単位は、試験中に画面でテキストを見られます。基礎単位では見られません。",
+          "電卓は、どの単位でも画面に表示されません。"
+        ],
+        "table": {
+          "header": [
+            "単位",
+            "時間",
+            "問題数",
+            "配点"
+          ],
+          "rows": [
+            [
+              "基礎",
+              "40分",
+              "50問",
+              "各2点"
+            ],
+            [
+              "自動車保険",
+              "40分",
+              "20問",
+              "各5点"
+            ],
+            [
+              "火災保険",
+              "40分",
+              "20問",
+              "各5点"
+            ],
+            [
+              "傷害疾病保険",
+              "40分",
+              "20問",
+              "各5点"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "受験手数料は？",
+        "items": [
+          "1回の申し込みで受ける単位の数で決まります。どれも税込です。"
+        ],
+        "after": [
+          "まとめて申し込めるのは、同じ日に続けて受ける単位だけです。"
+        ],
+        "table": {
+          "header": [
+            "単位の数",
+            "受験手数料"
+          ],
+          "rows": [
+            [
+              "1単位",
+              "2,700円"
+            ],
+            [
+              "2単位",
+              "5,100円"
+            ],
+            [
+              "3単位",
+              "5,600円"
+            ],
+            [
+              "4単位",
+              "6,100円"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "いつ受けられる？",
+        "items": [
+          "月曜から土曜に受けられます。祝日と年末年始は休みです。",
+          "申し込みは試験日の90日前からです。募集人・資格情報システムで申し込みます。",
+          "当日は受験票と本人確認書類が必要です。遅刻や欠席をしても、受験手数料は戻りません。"
+        ]
+      },
+      {
+        "title": "結果と有効期間は？",
+        "items": [
+          "結果は、受験日の3営業日後の翌日から、申し込みサイトで確認できます。",
+          "合格は単位ごとに5年の更新制です。"
+        ]
+      },
+      {
+        "title": "このアプリで決めていること",
+        "items": [
+          "模試の問題数・時間・合格点は、公表されている内容に合わせています。",
+          "分野ごと・出題形式ごとの問題数は公表されていないため、このアプリが独自に決めたものです。"
+        ]
+      }
+    ],
+    "officialUrl": "https://www.sonpo-dairiten.jp/ippan/",
+    "note": "このアプリは、日本損害保険協会とは関係のない非公式アプリです。"
+  },
+  "bookLabel": "火災"
+}

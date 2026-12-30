@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "appID": "sonpoippan",
+  "brand": {
+    "welcomeMascotColor": "#1A9FB6",
+    "intro": "tower",
+    "name": {
+      "latin": "損保試験",
+      "japanese": "対策"
+    },
+    "tagline": "読む・解く・試す",
+    "welcomeMessage": [
+      "まずは学習する単位を選びましょう。",
+      "あとからいつでも切り替えられます。"
+    ],
+    "appStoreID": "6851181520",
+    "appStoreProviderToken": "129453709",
+    "supportEmail": "support@angelheart.ai",
+    "links": {
+      "privacy": "https://angelheart.ai/privacy/",
+      "terms": "https://angelheart.ai/terms/",
+      "support": "https://angelheart.ai/support/",
+      "webTest": "https://angelheart.ai/apps/sonpoippan/web-test/vesyyjjvlvb4bclv/"
+    },
+    "termsRevision": 1,
+    "unofficialTitles": [
+      "非公式のアプリです",
+      "問題・解説について",
+      "試験の申込み・最新情報"
+    ],
+    "unofficialMessage": [
+      "本アプリは非公式の学習アプリです。一般社団法人日本損害保険協会が作成・承認したものではありません。",
+      "問題・解説は法令などの公開資料をもとに独自に作成したもので、実際の試験問題や公式教材ではありません。",
+      "試験の申込みや最新の情報は、一般社団法人日本損害保険協会の公式サイトでご確認ください。"
+    ],
+    "syllabusAbout": {
+      "points": [
+        "公式の教材では【ありません】。",
+        "出題範囲に沿って書き下ろした解説です。"
+      ]
+    },
+    "markPractice": {
+      "text": "保険募集人は、契約者に重要事項を説明しなければならない。",
+      "marked": "重要事項を説明しなければならない"
+    },
+    "padColumnDivider": true
+  },
+  "exams": [
+    "SONPO",
+    "SONPO-AUTO",
+    "SONPO-FIRE",
+    "SONPO-INJ",
+    "SDAI-LAW",
+    "SDAI-TAX"
+  ],
+  "brandBooks": [],
+  "groups": [
+    {
+      "id": "sonpo",
+      "title": "損保一般試験",
+      "purchaseTitle": "General Examination",
+      "dot": {
+        "light": "#1A9FB6",
+        "dark": "#1A9FB6"
+      },
+      "exams": [
+        "SONPO",
+        "SONPO-AUTO",
+        "SONPO-FIRE",
+        "SONPO-INJ"
+      ]
+    },
+    {
+      "id": "sdai",
+      "title": "損保大学課程",
+      "purchaseTitle": "College Course",
+      "dot": {
+        "light": "#6A548E",
+        "dark": "#6A548E"
+      },
+      "exams": [
+        "SDAI-LAW",
+        "SDAI-TAX"
+      ]
+    }
+  ],
+  "entitlements": [
+    {
+      "id": "sonpo",
+      "exams": [
+        "SONPO",
+        "SONPO-AUTO",
+        "SONPO-FIRE",
+        "SONPO-INJ"
+      ],
+      "purchaseName": "損保一般試験",
+      "purchaseSubtitle": "基礎・自動車・火災・傷害",
+      "chipLabel": "GI"
+    },
+    {
+      "id": "sdai",
+      "exams": [
+        "SDAI-LAW",
+        "SDAI-TAX"
+      ],
+      "purchaseName": "損保大学課程",
+      "purchaseSubtitle": "法律・税務",
+      "chipLabel": "GIU"
+    }
+  ],
+  "bundles": [
+    {
+      "id": "sonpoall",
+      "name": "損保一般試験＋損保大学課程",
+      "entitlements": [
+        "sonpo",
+        "sdai"
+      ],
+      "glow": "sonpoall"
+    }
+  ],
+  "glows": {
+    "sonpoall": {
+      "base": [
+        {
+          "color": "#0A7690",
+          "location": 0
+        },
+        {
+          "color": "#0A7690",
+          "location": 1
+        }
+      ],
+      "begin": [
+        0,
+        0
+      ],
+      "end": [
+        1,
+        1
+      ],
+      "layers": [],
+      "shadow": {
+        "color": "#0A7690",
+        "opacity": 0.26,
+        "sameInDark": true
+      }
+    }
+  },
+  "appIcons": [
+    {
+      "name": "color",
+      "title": "カラー"
+    },
+    {
+      "name": "night",
+      "title": "ナイト",
+      "alternateName": "AppIcon-Night"
+    },
+    {
+      "name": "simple",
+      "title": "シンプル",
+      "alternateName": "AppIcon-Simple"
+    },
+    {
+      "name": "simple_night",
+      "title": "シンプルナイト",
+      "alternateName": "AppIcon-SimpleNight"
+    }
+  ],
+  "sync": {
+    "root": "apps/sonpoippan/users/{uid}"
+  },
+  "firebase": {
+    "android": {
+      "apiKey": "AIzaSyDBR8Edsi1tVEkQZeHY1Hmf7OYQ1N0_ZHU",
+      "appId": "1:23389998110:android:c528de8c5091c2e371320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyBrY_wuvG5ZpDSm8yvPCbWwJ6xTk8IHSgA",
+      "appId": "1:23389998110:web:6da1355d6b375f1671320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    }
+  },
+  "firebaseDev": {
+    "ios": {
+      "apiKey": "AIzaSyDpm-iylFHyWPdK6Q7lfP_iNGRcSl1dt4o",
+      "appId": "1:572734184295:ios:f3f0199d32cdf231b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app",
+      "iosBundleId": "ai.angelheart.sonpoippan",
+      "iosClientId": "572734184295-b04f2jegthicooavcidbq6giu7o4oa3d.apps.googleusercontent.com"
+    },
+    "android": {
+      "apiKey": "AIzaSyBl58BnC71KAdkBIRIOswherr-YdVHBEck",
+      "appId": "1:572734184295:android:2d2f553ad66b95b5b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyCQYUzbzflqYVdEKUdREMNT5ducXsDwP1A",
+      "appId": "1:572734184295:web:0e962259917a85d2b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    }
+  },
+  "revenueCat": {
+    "apiKeys": {
+      "ios": "appl_UTQYWbMFjjHJdXevCXgyxBncexU",
+      "android": "goog_DBdgdkfCtKmtuaCTZVZiZdvSvvy"
+    }
+  },
+  "questionApi": "https://jstqb-questions.pikacode.workers.dev",
+  "storeKitProducts": {
+    "sonpoippan.sonpo.full": [
+      "sonpo"
+    ],
+    "sonpoippan.sdai.full": [
+      "sdai"
+    ],
+    "sonpoippan.all.bundle": [
+      "sonpo",
+      "sdai"
+    ]
+  },
+  "inDevelopment": true,
+  "bundleCheckAllow": [
+    "公認会計士",
+    "生成AI",
+    "衛生管理者"
+  ]
+}
