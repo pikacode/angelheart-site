@@ -17,6 +17,7 @@
     ],
     "playStoreID": "ai.angelheart.aiagentstrategist",
     "playStoreLive": true,
+    "appStoreLive": true,
     "appStoreID": "6842883776",
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",

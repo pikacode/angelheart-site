@@ -134,15 +134,11 @@
       let wide = null;
       function place() {
         const w = innerWidth, h = innerHeight, isWide = w >= 874;
-        let cy, iw, ih, half;
         const box = sprite ? sprite.phone : {};
-        if (isWide) {
-          const k = Math.min(1, w / 1180, h / 820);
-          iw = box.boxW || 230; ih = box.boxH || 140; half = 70; cy = (h - 874 * k) / 2 + 324 * k;
-          root.style.setProperty('--k', k);
-        } else {
-          iw = box.boxW || 230; ih = box.boxH || 140; half = 70; cy = h * 324 / 874;
-        }
+        const k = isWide ? Math.min(1, w / 1180, h / 820) : 1;
+        const iw = isWide ? 900 * k : box.boxW || 230, ih = isWide ? 162 * k : 140;
+        const top = isWide ? (h - 820 * k) / 2 + 190 * k : h * 324 / 874 - 70;
+        if (isWide) root.style.setProperty('--k', k);
         if (isWide !== wide) {
           wide = isWide;
           root.classList.toggle('wide', isWide);
@@ -150,17 +146,16 @@
         if (sprite && img.dataset.wide !== String(isWide)) {
           img.dataset.wide = String(isWide);
           const suffix = (dark ? '-dark' : '') + '.png';
-          img.src = 'boot/base' + suffix;
+          img.src = 'boot/base' + (isWide ? '-wide' : '') + suffix;
           if (hasCtfl) ctfl.src = 'boot/ctfl' + suffix;
         }
-        const left = (w - iw) / 2, top = cy - ih / 2;
-        if (sprite) Object.assign(img.style, { width: iw + 'px', height: ih + 'px', left: left + 'px', top: top + 'px' });
+        if (sprite) Object.assign(img.style, { width: iw + 'px', height: ih + 'px', left: (w - iw) / 2 + 'px', top: top + 'px' });
         if (hasCtfl) {
-          const sp = sprite.phone, s = iw / sp.w;
-          Object.assign(ctfl.style, { width: sp.cw * s + 'px', height: sp.ch * s + 'px', left: left + sp.x * s + 'px', top: top + sp.y * s + 'px',
-            transformOrigin: sp.px * s + 'px ' + sp.py * s + 'px', transform: 'rotate(-9deg)' });
+          const s = (isWide ? 86.5 / 72 * k : 1) / 3, bottom = top + (isWide ? 95 * k : 80);
+          Object.assign(ctfl.style, { width: box.cw * s + 'px', height: box.ch * s + 'px', left: w / 2 + (box.x - box.w / 2) * s + 'px', top: bottom + (box.y - 240) * s + 'px',
+            transformOrigin: box.px * s + 'px ' + box.py * s + 'px', transform: 'rotate(-9deg)' });
         }
-        const below = cy + half + 16 * (isWide ? Math.min(1, w / 1180, h / 820) : 1);
+        const below = top + ih + 16 * k;
         progress.style.top = below + 'px';
         dots.style.top = below + 8 + 'px';
       }

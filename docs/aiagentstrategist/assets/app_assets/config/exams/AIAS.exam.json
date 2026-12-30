@@ -103,6 +103,7 @@
     }
   },
   "niboshiPerItem": 4,
+  "calculator": false,
   "answerTypes": [
     "single"
   ],
