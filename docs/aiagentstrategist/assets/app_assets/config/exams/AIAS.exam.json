@@ -10,38 +10,184 @@
   "isFree": false,
   "syllabusVersionNote": "公式シラバス Ver.1.3 対応",
   "color": {
-    "light": ["#3B64BA", "#1D4F89"],
-    "dark": ["#3B64BA", "#1D4F89"],
-    "buttonLight": ["#3B64BA", "#1D4F89"],
-    "buttonDark": ["#3B64BA", "#1D4F89"],
-    "ink": { "light": "#1D4F89", "dark": "#1D4F89" }
+    "light": [
+      "#547FD8",
+      "#3365A0"
+    ],
+    "dark": [
+      "#547FD8",
+      "#3365A0"
+    ],
+    "buttonLight": [
+      "#547FD8",
+      "#3365A0"
+    ],
+    "buttonDark": [
+      "#547FD8",
+      "#3365A0"
+    ],
+    "ink": {
+      "light": "#3365A0",
+      "dark": "#3365A0"
+    }
   },
-  "chapterShortNames": { "1": "AIエージェント基礎", "2": "業務の基礎", "3": "データとマネジメント", "4": "ワークフロー設計", "5": "組織設計", "6": "5Dモデル" },
-  "chapterSubtitles": { "1": "生成AIとAIエージェントの仕組み", "2": "業務を構造でとらえる", "3": "データ・RAG・ガバナンス", "4": "自動化レベルと設計の型", "5": "人と組織の変え方", "6": "企画から定着までの進め方" },
+  "chapterShortNames": {
+    "1": "AIエージェント基礎",
+    "2": "業務の基礎",
+    "3": "データとマネジメント",
+    "4": "ワークフロー設計",
+    "5": "組織設計",
+    "6": "5Dモデル"
+  },
+  "chapterSubtitles": {
+    "1": "生成AIとAIエージェントの仕組み",
+    "2": "業務を構造でとらえる",
+    "3": "データ・RAG・ガバナンス",
+    "4": "自動化レベルと設計の型",
+    "5": "人と組織の変え方",
+    "6": "企画から定着までの進め方"
+  },
   "resources": {
     "catalog": "大纲",
     "syllabus": "大纲",
     "syllabusPrefix": "AIAS-Custom",
-    "index": { "official": "../research/AIエージェント・ストラテジスト/大纲结构.json", "version": "1.3" }
+    "index": {
+      "official": "../research/AIエージェント・ストラテジスト/大纲结构.json",
+      "version": "1.3"
+    }
+  },
+  "hidden": {
+    "practiceModeSwitch": "待定：题库有补充题，关掉的原因没有记录"
   },
   "mockExam": {
     "questionCount": 50,
     "durationMinutes": 90,
     "passingCount": 32,
     "passingOfficial": false,
-    "passRate": { "label": "2026年7月", "percent": 39.8 },
-    "preparationDays": 60
+    "passRate": {
+      "label": "2026年7月",
+      "percent": 39.8
+    },
+    "preparationDays": 60,
+    "caseCount": 2,
+    "levelGroups": {
+      "基礎": [
+        "K1",
+        "K2"
+      ],
+      "発展": [
+        "K3"
+      ]
+    },
+    "levelQuestionCounts": {
+      "基礎": 20,
+      "発展": 10
+    }
   },
   "free": {
     "chapters": [],
-    "sections": ["1.1", "1.2", "1.3", "1.4", "2.1", "3.1", "4.1", "5.1", "6.1"],
-    "labels": {"free": "範囲", "locked": "残りの節"}
+    "sections": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "2.1",
+      "3.1",
+      "4.1",
+      "5.1",
+      "6.1"
+    ],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの節"
+    }
   },
-  "answerTypes": ["single"],
+  "niboshiPerItem": 4,
+  "answerTypes": [
+    "single"
+  ],
   "practiceModeSwitch": false,
   "formats": [
-    { "key": "scenario", "label": "状況判断", "questionType": "scenario" },
-    { "key": "term", "label": "用語・概念" },
-    { "key": "case", "label": "ケース分析", "case": true }
-  ]
+    {
+      "key": "scenario",
+      "label": "状況判断",
+      "questionType": "scenario"
+    },
+    {
+      "key": "term",
+      "label": "用語・概念"
+    },
+    {
+      "key": "case",
+      "label": "ケース分析",
+      "case": true
+    }
+  ],
+  "examInfo": {
+    "sections": [
+      {
+        "title": "どんな試験？",
+        "items": [
+          "試験時間90分のオンライン試験です。自宅やオフィスから受けられます。",
+          "問題数は、第1回のあとの公式発表では全50問です。",
+          "受験資格の制限はありません。",
+          "受験料は14,800円（税込）です。",
+          "申し込んだあとのキャンセル、返金、受験期間の変更は、原則できません。"
+        ]
+      },
+      {
+        "title": "合格ラインは？",
+        "items": [
+          "合格ラインと採点方法は公表されていません。",
+          "模擬試験の32問は、このアプリが学習の目安として決めた目標です。",
+          "ここでの「合格」はこの目標に届いたことを表し、本試験の合格を示すものではありません。",
+          "第1回の合格率は39.8%でした。"
+        ]
+      },
+      {
+        "title": "受ける前に準備すること",
+        "items": [
+          "パソコンで受けます。スマートフォンとタブレットでは受けられません。",
+          "ブラウザは Google Chrome か Microsoft Edge の最新版が推奨です。",
+          "パソコンがスリープしないように設定し、安定した回線を用意しましょう。"
+        ]
+      },
+      {
+        "title": "受けるときの注意",
+        "items": [
+          "公式テキスト、メモ、表計算ソフト、電卓、検索、AIツールは使えません。",
+          "始めると90分は止められません。画面を閉じても時間は進みます。",
+          "ほかのタブやウィンドウへの切り替えは記録され、失格になることがあります。",
+          "1回の申し込みで受けられるのは1回だけです。"
+        ]
+      },
+      {
+        "title": "結果はいつ？",
+        "items": [
+          "受験期間が終わった翌月の25日までに、メールで届きます。"
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "label": "第3回の申込締切",
+        "date": "2027-01-20"
+      },
+      {
+        "label": "第3回の受験開始",
+        "date": "2027-02-01"
+      },
+      {
+        "label": "第3回の受験最終日",
+        "date": "2027-02-28"
+      },
+      {
+        "label": "第3回の合否通知（予定）",
+        "date": "2027-03-25"
+      }
+    ],
+    "officialUrl": "https://aicx.jp/certifications/strategist",
+    "note": "このアプリは、AICX協会とは関係のない非公式アプリです。"
+  },
+  "bookLabel": "AI"
 }

@@ -9,39 +9,40 @@
     "homeTitle": "AIエージェント・ストラテジスト",
     "tagline": "読む・解く・試す",
     "startButton": "AI戦略家への一歩を",
+    "welcomeMascotColor": "#34508D",
     "intro": "globe",
     "welcomeMessage": [
       "いっしょに合格を目指しましょう。",
       "読む・解く・試すで、しっかり対策。"
     ],
     "playStoreID": "ai.angelheart.aiagentstrategist",
-    "playStoreLive": false,
+    "playStoreLive": true,
     "appStoreID": "6842883776",
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",
     "links": {
-      "privacy": "https://angelheart.ai/apps/aiagentstrategist/privacy/",
-      "terms": "https://angelheart.ai/apps/aiagentstrategist/terms/",
-      "support": "https://angelheart.ai/apps/aiagentstrategist/support/",
+      "privacy": "https://angelheart.ai/privacy/",
+      "terms": "https://angelheart.ai/terms/",
+      "support": "https://angelheart.ai/support/",
       "webTest": "https://angelheart.ai/apps/aiagentstrategist/web-test/mltdpe00xo49idh1/"
     },
-    "termsRevision": 1,
+    "termsRevision": 2,
     "unofficialTitles": [
       "非公式のアプリです",
       "問題・解説について",
       "試験の申込み・最新情報"
     ],
     "unofficialMessage": [
-      "本アプリは個人が開発した非公式の学習アプリです。一般社団法人AICX協会が作成・承認したものではありません。",
+      "本アプリは Hoshino Hikari Software Inc. が開発した非公式の学習アプリです。一般社団法人AICX協会が作成・承認したものではありません。",
       "問題・解説・シラバス解説は、公式シラバスの到達目標をもとに独自に作成したもので、実際の試験問題や公式教材ではありません。",
       "試験の申込みや最新の情報は、AICX協会の公式サイトでご確認ください。"
     ],
     "syllabusAbout": {
       "points": [
-        "AICX協会公式の教材ではありません。",
-        "知識の範囲は公式シラバスと同じです。",
+        "AICX協会公式の教材では【ありません】。",
+        "知識の範囲は【公式シラバスと同じ】です。",
         "公式シラバスのSectionごとに書き下ろした解説です。",
-        "各節の最後に試験の要点があります。",
+        "各節の最後に【試験の要点】があります。",
         "問題も公式の内容をもとに作っています。"
       ]
     },
@@ -59,8 +60,8 @@
       "id": "aias",
       "title": "AIエージェント",
       "dot": {
-        "light": "#1D4F89",
-        "dark": "#1D4F89"
+        "light": "#3365A0",
+        "dark": "#3365A0"
       },
       "exams": [
         "AIAS"
@@ -72,7 +73,8 @@
       "id": "aias",
       "exams": [
         "AIAS"
-      ]
+      ],
+      "chipLabel": "AIAS"
     }
   ],
   "bundles": [],
