@@ -9,41 +9,140 @@
   "isFree": false,
   "syllabusVersionNote": "JSTQB CTFL v4.0 シラバス対応",
   "color": {
-    "light": ["#1D9BCE", "#077CAF"],
-    "dark": ["#1D9BCE", "#077CAF"],
-    "buttonLight": ["#1D9BCE", "#077CAF"],
-    "buttonDark": ["#1D9BCE", "#077CAF"],
-    "ink": { "light": "#077CAF", "dark": "#077CAF" }
+    "light": [
+      "#1D9BCE",
+      "#077CAF"
+    ],
+    "dark": [
+      "#1D9BCE",
+      "#077CAF"
+    ],
+    "buttonLight": [
+      "#1D9BCE",
+      "#077CAF"
+    ],
+    "buttonDark": [
+      "#1D9BCE",
+      "#077CAF"
+    ],
+    "ink": {
+      "light": "#077CAF",
+      "dark": "#077CAF"
+    }
   },
-  "chapterShortNames": { "1": "基礎", "2": "ライフサイクル", "3": "静的テスト", "4": "テスト技法", "5": "マネジメント", "6": "ツール" },
-  "chapterSubtitles": { "3": "レビューと静的解析" },
+  "chapterShortNames": {
+    "1": "基礎",
+    "2": "ライフサイクル",
+    "3": "静的テスト",
+    "4": "テスト技法",
+    "5": "マネジメント",
+    "6": "ツール"
+  },
+  "chapterSubtitles": {
+    "3": "レビューと静的解析"
+  },
   "resources": {
     "catalog": "Syllabus/Catalog/CTFL/Version2023V4.0.J02",
     "syllabus": "Syllabus/CTFL-Custom/Version2.0"
+  },
+  "hidden": {
+    "passingInfo": "合格线是官方公布的，不用说明"
   },
   "mockExam": {
     "questionCount": 40,
     "durationMinutes": 60,
     "passingCount": 26,
-    "passRate": { "label": "2025年度", "percent": 63.72 },
+    "passRate": {
+      "label": "2025年度",
+      "percent": 63.72
+    },
     "preparationDays": 60,
-    "chapterQuestionCounts": { "1": 8, "2": 6, "3": 4, "4": 11, "5": 9, "6": 2 }, "levelQuestionCounts": {"K1": 8, "K2": 24, "K3": 8}, "chapterLevelQuestionCounts": {"1": {"K1": 2, "K2": 6}, "2": {"K1": 2, "K2": 4}, "3": {"K1": 2, "K2": 2}, "4": {"K2": 6, "K3": 5}, "5": {"K1": 1, "K2": 5, "K3": 3}, "6": {"K1": 1, "K2": 1}}
+    "chapterQuestionCounts": {
+      "1": 8,
+      "2": 6,
+      "3": 4,
+      "4": 11,
+      "5": 9,
+      "6": 2
+    },
+    "levelQuestionCounts": {
+      "K1": 8,
+      "K2": 24,
+      "K3": 8
+    },
+    "chapterLevelQuestionCounts": {
+      "1": {
+        "K1": 2,
+        "K2": 6
+      },
+      "2": {
+        "K1": 2,
+        "K2": 4
+      },
+      "3": {
+        "K1": 2,
+        "K2": 2
+      },
+      "4": {
+        "K2": 6,
+        "K3": 5
+      },
+      "5": {
+        "K1": 1,
+        "K2": 5,
+        "K3": 3
+      },
+      "6": {
+        "K1": 1,
+        "K2": 1
+      }
+    }
   },
   "free": {
-    "chapters": ["1"],
-    "sections": ["2.1", "3.1", "4.1", "5.1", "6.1"],
-    "labels": {"free": "範囲", "locked": "残りの節"}
+    "chapters": [
+      "1"
+    ],
+    "sections": [
+      "2.1",
+      "3.1",
+      "4.1",
+      "5.1",
+      "6.1"
+    ],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの節"
+    }
   },
   "niboshiPerItem": 6,
-  "answerTypes": ["single"],
+  "calculator": false,
+  "answerTypes": [
+    "single"
+  ],
   "formats": [
-    { "key": "knowledge", "label": "知識・理解" },
-    { "key": "calc", "label": "計算・技法", "kLevel": "K3" }
+    {
+      "key": "knowledge",
+      "label": "知識・理解"
+    },
+    {
+      "key": "calc",
+      "label": "計算・技法",
+      "kLevel": "K3"
+    }
   ],
   "examInfo": {
     "anytime": {
       "text": "テストセンターの空いている日を予約します。",
-      "rows": [["会場", "ピアソンVUE テストセンター"], ["受験料", "22,000円（税込）"]]
+      "rows": [
+        [
+          "会場",
+          "ピアソンVUE テストセンター"
+        ],
+        [
+          "受験料",
+          "22,000円（税込）"
+        ]
+      ]
     },
     "sections": [
       {
@@ -82,5 +181,6 @@
     ],
     "officialUrl": "https://www.jstqb.jp/guidance/",
     "note": "このアプリは、JSTQB・ISTQB とは関係のない非公式アプリです。"
-  }
+  },
+  "bookLabel": "CTFL"
 }

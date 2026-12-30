@@ -9,35 +9,121 @@
   "isFree": false,
   "syllabusVersionNote": "JSTQB CTAL-TA v4.0 シラバス対応",
   "color": {
-    "light": ["#31A6A0", "#227C78"],
-    "dark": ["#31A6A0", "#227C78"],
-    "buttonLight": ["#31A6A0", "#227C78"],
-    "buttonDark": ["#31A6A0", "#227C78"],
-    "ink": { "light": "#227C78", "dark": "#227C78" }
+    "light": [
+      "#31A6A0",
+      "#227C78"
+    ],
+    "dark": [
+      "#31A6A0",
+      "#227C78"
+    ],
+    "buttonLight": [
+      "#31A6A0",
+      "#227C78"
+    ],
+    "buttonDark": [
+      "#31A6A0",
+      "#227C78"
+    ],
+    "ink": {
+      "light": "#227C78",
+      "dark": "#227C78"
+    }
   },
-  "chapterShortNames": { "1": "テストプロセス", "2": "リスクベース", "3": "分析と設計", "4": "品質特性", "5": "欠陥予防" },
+  "chapterShortNames": {
+    "1": "テストプロセス",
+    "2": "リスクベース",
+    "3": "分析と設計",
+    "4": "品質特性",
+    "5": "欠陥予防"
+  },
   "resources": {
     "catalog": "Syllabus/Catalog/TA/Version4.0.J01",
     "syllabus": "Syllabus/TA-Custom/Version2.0"
+  },
+  "hidden": {
+    "passingInfo": "合格线是官方公布的，不用说明"
   },
   "mockExam": {
     "questionCount": 45,
     "durationMinutes": 120,
     "passingCount": 30,
-    "passRate": { "label": "2025年度", "percent": 38.61 },
+    "passRate": {
+      "label": "2025年度",
+      "percent": 38.61
+    },
     "preparationDays": 105,
-    "chapterQuestionCounts": { "1": 8, "2": 3, "3": 22, "4": 4, "5": 8 }, "levelQuestionCounts": {"K2": 18, "K3": 21, "K4": 6}, "chapterLevelQuestionCounts": {"1": {"K2": 7, "K3": 1}, "2": {"K2": 1, "K4": 2}, "3": {"K2": 4, "K3": 16, "K4": 2}, "4": {"K2": 4}, "5": {"K2": 2, "K3": 4, "K4": 2}}
+    "chapterQuestionCounts": {
+      "1": 8,
+      "2": 3,
+      "3": 22,
+      "4": 4,
+      "5": 8
+    },
+    "levelQuestionCounts": {
+      "K2": 18,
+      "K3": 21,
+      "K4": 6
+    },
+    "chapterLevelQuestionCounts": {
+      "1": {
+        "K2": 7,
+        "K3": 1
+      },
+      "2": {
+        "K2": 1,
+        "K4": 2
+      },
+      "3": {
+        "K2": 4,
+        "K3": 16,
+        "K4": 2
+      },
+      "4": {
+        "K2": 4
+      },
+      "5": {
+        "K2": 2,
+        "K3": 4,
+        "K4": 2
+      }
+    }
   },
   "free": {
-    "chapters": ["1"],
-    "sections": ["2.1", "3.1", "4.1", "5.1"],
-    "labels": {"free": "範囲", "locked": "残りの節"}
+    "chapters": [
+      "1"
+    ],
+    "sections": [
+      "2.1",
+      "3.1",
+      "4.1",
+      "5.1"
+    ],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの節"
+    }
   },
   "niboshiPerItem": 7,
-  "answerTypes": ["single"],
+  "calculator": false,
+  "answerTypes": [
+    "single"
+  ],
   "formats": [
-    { "key": "knowledge", "label": "知識・理解" },
-    { "key": "calc", "label": "計算・技法", "kLevel": "K3" }
+    {
+      "key": "knowledge",
+      "label": "知識・理解"
+    },
+    {
+      "key": "calc",
+      "label": "計算・技法",
+      "kLevel": "K3"
+    },
+    {
+      "key": "analysis",
+      "label": "状況分析",
+      "kLevel": "K4"
+    }
   ],
   "examInfo": {
     "sections": [
@@ -91,5 +177,6 @@
     ],
     "officialUrl": "https://www.jstqb.jp/guidance/",
     "note": "このアプリは、JSTQB・ISTQB とは関係のない非公式アプリです。"
-  }
+  },
+  "bookLabel": "TA"
 }

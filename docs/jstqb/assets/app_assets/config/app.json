@@ -13,6 +13,7 @@
     "appStoreProviderToken": "129453709",
     "playStoreID": "ai.angelheart.jstqb",
     "playStoreLive": true,
+    "appStoreLive": true,
     "supportEmail": "support@angelheart.ai",
     "links": {
       "privacy": "https://angelheart.ai/apps/jstqb/privacy/",
@@ -87,19 +88,22 @@
       "id": "ctfl",
       "exams": [
         "CTFL"
-      ]
+      ],
+      "chipLabel": "CTFL"
     },
     {
       "id": "tm",
       "exams": [
         "TM"
-      ]
+      ],
+      "chipLabel": "TM"
     },
     {
       "id": "ta",
       "exams": [
         "TA"
-      ]
+      ],
+      "chipLabel": "TA"
     }
   ],
   "bundles": [
@@ -129,7 +133,8 @@
     },
     {
       "id": "ctfl_ta_tm",
-      "name": "全3科目", "sukimaName": "JSTQB 全3科目",
+      "name": "全3科目",
+      "sukimaName": "JSTQB 全3科目",
       "entitlements": [
         "ctfl",
         "tm",
@@ -138,12 +143,30 @@
     }
   ],
   "accentFallback": {
-    "light": ["#73A3C7", "#6597BE"],
-    "dark": ["#73A3C7", "#6597BE"],
-    "buttonLight": ["#73A3C7", "#6597BE"],
-    "buttonDark": ["#73A3C7", "#6597BE"],
-    "ink": { "light": "#2F5F82", "dark": "#2F5F82" },
-    "solid": { "light": "#5A8FB8", "dark": "#5A8FB8" }
+    "light": [
+      "#73A3C7",
+      "#6597BE"
+    ],
+    "dark": [
+      "#73A3C7",
+      "#6597BE"
+    ],
+    "buttonLight": [
+      "#73A3C7",
+      "#6597BE"
+    ],
+    "buttonDark": [
+      "#73A3C7",
+      "#6597BE"
+    ],
+    "ink": {
+      "light": "#2F5F82",
+      "dark": "#2F5F82"
+    },
+    "solid": {
+      "light": "#5A8FB8",
+      "dark": "#5A8FB8"
+    }
   },
   "glows": {
     "start": {
@@ -347,19 +370,53 @@
     }
   },
   "appIcons": [
-    {"name": "classic", "title": "クラシック"},
-    {"name": "geek", "title": "ギーク", "alternateName": "AppIcon-Night"},
-    {"name": "modern", "title": "モダン", "alternateName": "AppIcon-Sky"},
-    {"name": "simple", "title": "シンプル", "alternateName": "AppIcon-Classic"}
+    {
+      "name": "classic",
+      "title": "クラシック"
+    },
+    {
+      "name": "geek",
+      "title": "ギーク",
+      "alternateName": "AppIcon-Night"
+    },
+    {
+      "name": "modern",
+      "title": "モダン",
+      "alternateName": "AppIcon-Sky"
+    },
+    {
+      "name": "simple",
+      "title": "シンプル",
+      "alternateName": "AppIcon-Classic"
+    }
   ],
   "storeKitProducts": {
-    "jstqbios.ctfl.full": ["ctfl"],
-    "jstqbios.ta.full": ["ta"],
-    "jstqbios.tm.full": ["tm"],
-    "jstqbios.tatm.bundle": ["ta", "tm"],
-    "jstqb.ios.ctfl_ta.full": ["ctfl", "ta"],
-    "jstqb.ios.ctfl_tm.full": ["ctfl", "tm"],
-    "jstqb.ios.ctfl_ta_tm.full": ["ctfl", "ta", "tm"]
+    "jstqbios.ctfl.full": [
+      "ctfl"
+    ],
+    "jstqbios.ta.full": [
+      "ta"
+    ],
+    "jstqbios.tm.full": [
+      "tm"
+    ],
+    "jstqbios.tatm.bundle": [
+      "ta",
+      "tm"
+    ],
+    "jstqb.ios.ctfl_ta.full": [
+      "ctfl",
+      "ta"
+    ],
+    "jstqb.ios.ctfl_tm.full": [
+      "ctfl",
+      "tm"
+    ],
+    "jstqb.ios.ctfl_ta_tm.full": [
+      "ctfl",
+      "ta",
+      "tm"
+    ]
   },
   "sync": {
     "root": "users/{uid}",
