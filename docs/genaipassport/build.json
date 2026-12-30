@@ -1,7 +1,8 @@
 {
-  "build": "20261230_1759",
-  "sha": "e04d384e7ac9c03879963db1cf1ae7eed235bb79",
-  "released": 1798621348,
-  "size": 6855816,
-  "secs": 148
+  "build": "20261231_0211",
+  "sha": "fdb8d666247b94de7766f6eac22fbeb7c22f1741",
+  "committed": "2026-12-30T15:51:55+00:00",
+  "released": 1798651122,
+  "size": 6866262,
+  "secs": 249
 }

@@ -53,6 +53,7 @@
     ],
     "playStoreID": "ai.angelheart.genaipassport",
     "playStoreLive": true,
+    "appStoreLive": true,
     "appStoreID": "6832014290",
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",
@@ -117,17 +118,18 @@
   "appIcons": [
     {
       "name": "white",
-      "title": "クラシック"
+      "title": "クラシック",
+      "id": "white_v2"
+    },
+    {
+      "name": "plain",
+      "title": "シンプル",
+      "alternateName": "AppIcon-Neural"
     },
     {
       "name": "passport_navy",
       "title": "ナイト",
       "alternateName": "AppIcon-PassportNavy"
-    },
-    {
-      "name": "neural",
-      "title": "ノード",
-      "alternateName": "AppIcon-Neural"
     },
     {
       "name": "navy",
