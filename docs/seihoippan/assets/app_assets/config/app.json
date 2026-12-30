@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "appID": "seihoippan",
   "brand": {
+    "welcomeMascotColor": "#CF7A8F",
     "intro": "tree",
     "introRevision": 3,
     "name": {

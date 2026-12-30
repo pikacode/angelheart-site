@@ -46,6 +46,9 @@
       "version": "2026"
     }
   },
+  "hidden": {
+    "practiceModeSwitch": "待定：题库有补充题，关掉的原因没有记录"
+  },
   "mockExam": {
     "questionCount": 82,
     "durationMinutes": 40,
@@ -63,9 +66,26 @@
     },
     "passingOfficial": false,
     "typeField": "sampleType",
+    "typeGroups": {
+      "三句選一": [
+        "単一選択:3"
+      ],
+      "二語選一": [
+        "単一選択:2"
+      ]
+    },
+    "typeOrder": [
+      "ドロップダウン",
+      "計算",
+      "複数選択（2つ選べ）",
+      "三句選一",
+      "○×",
+      "二語選一"
+    ],
     "typeQuestionCounts": {
       "○×": 30,
-      "単一選択": 19,
+      "三句選一": 4,
+      "二語選一": 15,
       "ドロップダウン": 25,
       "計算": 5,
       "複数選択（2つ選べ）": 3
@@ -350,6 +370,32 @@
     "multiple"
   ],
   "practiceModeSwitch": false,
+  "formats": [
+    {
+      "key": "truefalse",
+      "label": "○×",
+      "sampleType": "○×"
+    },
+    {
+      "key": "single",
+      "label": "択一"
+    },
+    {
+      "key": "dropdown",
+      "label": "語句選択",
+      "sampleType": "ドロップダウン"
+    },
+    {
+      "key": "calculation",
+      "label": "計算",
+      "sampleType": "計算"
+    },
+    {
+      "key": "multiple",
+      "label": "複数選択",
+      "multipleChoice": true
+    }
+  ],
   "examInfo": {
     "sections": [
       {
