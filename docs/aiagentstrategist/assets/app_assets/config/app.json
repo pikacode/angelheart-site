@@ -25,6 +25,8 @@
       "privacy": "https://angelheart.ai/privacy/",
       "terms": "https://angelheart.ai/terms/",
       "support": "https://angelheart.ai/support/",
+      "web": "https://angelheart.ai/aiagentstrategist/",
+      "webShare": "https://angelheart.ai/aiagentstrategist",
       "webTest": "https://angelheart.ai/apps/aiagentstrategist/web-test/mltdpe00xo49idh1/"
     },
     "termsRevision": 2,
@@ -160,7 +162,6 @@
       "aias"
     ]
   },
-  "inDevelopment": true,
   "bundleCheckAllow": [
     "生成AI"
   ]

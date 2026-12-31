@@ -56,9 +56,6 @@
       "version": "1.3"
     }
   },
-  "hidden": {
-    "practiceModeSwitch": "待定：题库有补充题，关掉的原因没有记录"
-  },
   "mockExam": {
     "questionCount": 50,
     "durationMinutes": 90,
@@ -107,7 +104,6 @@
   "answerTypes": [
     "single"
   ],
-  "practiceModeSwitch": false,
   "formats": [
     {
       "key": "scenario",
