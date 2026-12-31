@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "appID": "shokumukiso",
+  "brand": {
+    "welcomeMascotColor": "#5060A2",
+    "intro": "strap",
+    "name": {
+      "latin": "職務基礎力試験",
+      "japanese": "対策"
+    },
+    "tagline": "読む・解く・試す",
+    "welcomeMessage": [
+      "さっそく学習を始めましょう。"
+    ],
+    "appStoreID": "6851754849",
+    "playStoreID": "ai.angelheart.shokumukiso",
+    "appStoreProviderToken": "129453709",
+    "supportEmail": "support@angelheart.ai",
+    "links": {
+      "privacy": "https://angelheart.ai/privacy/",
+      "terms": "https://angelheart.ai/terms/",
+      "support": "https://angelheart.ai/support/",
+      "web": "https://angelheart.ai/shokumukiso/",
+      "webShare": "https://angelheart.ai/shokumukiso",
+      "webTest": "https://angelheart.ai/apps/shokumukiso/web-test/dc92e9pwm1a2g7sn/"
+    },
+    "termsRevision": 1,
+    "unofficialTitles": [
+      "非公式のアプリです",
+      "問題・解説について",
+      "試験の申込み・最新情報"
+    ],
+    "unofficialMessage": [
+      "本アプリは非公式の学習アプリです。試験の実施団体が作成・承認したものではありません。",
+      "問題・解説は法令などの公開資料をもとに独自に作成したもので、実際の試験問題や公式教材ではありません。",
+      "試験の申込みや最新の情報は、試験の実施団体の公式サイトでご確認ください。"
+    ],
+    "markPractice": {
+      "text": "増加率が下がっても、0より上にある間は、実際の数は増える。",
+      "marked": "実際の数は増える"
+    },
+    "syllabusAbout": {
+      "points": [
+        "公式の教材では【ありません】。",
+        "出題範囲に沿って書き下ろした解説です。"
+      ]
+    }
+  },
+  "exams": [
+    "BEST"
+  ],
+  "brandBooks": [],
+  "groups": [
+    {
+      "id": "best",
+      "title": "職務能力試験",
+      "dot": {
+        "light": "#5060A2",
+        "dark": "#7588D0"
+      },
+      "exams": [
+        "BEST"
+      ]
+    }
+  ],
+  "entitlements": [
+    {
+      "id": "best",
+      "sukimaPurchaseName": "職務能力試験",
+      "exams": [
+        "BEST"
+      ],
+      "purchaseName": "職務能力試験",
+      "chipLabel": "BEST"
+    }
+  ],
+  "bundles": [],
+  "appIcons": [
+    {
+      "name": "color",
+      "title": "カラー"
+    },
+    {
+      "name": "night",
+      "title": "ナイト",
+      "alternateName": "AppIcon-Night"
+    },
+    {
+      "name": "simple",
+      "title": "シンプル",
+      "alternateName": "AppIcon-Simple"
+    },
+    {
+      "name": "simple_night",
+      "title": "シンプルナイト",
+      "alternateName": "AppIcon-SimpleNight"
+    }
+  ],
+  "sync": {
+    "root": "apps/shokumukiso/users/{uid}"
+  },
+  "firebase": {
+    "android": {
+      "apiKey": "AIzaSyDBR8Edsi1tVEkQZeHY1Hmf7OYQ1N0_ZHU",
+      "appId": "1:23389998110:android:31ffdf3f3677b05371320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyBrY_wuvG5ZpDSm8yvPCbWwJ6xTk8IHSgA",
+      "appId": "1:23389998110:web:0c000fb57e0d9ebe71320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    }
+  },
+  "firebaseDev": {
+    "ios": {
+      "apiKey": "AIzaSyDpm-iylFHyWPdK6Q7lfP_iNGRcSl1dt4o",
+      "appId": "1:572734184295:ios:f2d389ca87387bd1b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app",
+      "iosBundleId": "ai.angelheart.shokumukiso",
+      "iosClientId": "572734184295-hi528p0diaafda4boef5frig45mitejr.apps.googleusercontent.com"
+    },
+    "android": {
+      "apiKey": "AIzaSyBl58BnC71KAdkBIRIOswherr-YdVHBEck",
+      "appId": "1:572734184295:android:679a1dcd21f9bae3b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    },
+    "web": {
+      "apiKey": "AIzaSyCQYUzbzflqYVdEKUdREMNT5ducXsDwP1A",
+      "appId": "1:572734184295:web:b1cf8465f84fc56cb46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    }
+  },
+  "revenueCat": {
+    "apiKeys": {
+      "ios": "appl_ZdghtlgVFGRbPVLUyQagHYmdeYy",
+      "android": "goog_FkGjBRBqUDmPfxLyzIHtziPQVIa"
+    }
+  },
+  "questionApi": "https://jstqb-questions.pikacode.workers.dev",
+  "storeKitProducts": {
+    "shokumukiso.best.full": [
+      "best"
+    ]
+  },
+  "inDevelopment": true,
+  "bundleCheckAllow": [
+    "生成AI"
+  ]
+}
