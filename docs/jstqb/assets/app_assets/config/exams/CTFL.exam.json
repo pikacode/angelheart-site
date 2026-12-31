@@ -45,9 +45,7 @@
     "catalog": "Syllabus/Catalog/CTFL/Version2023V4.0.J02",
     "syllabus": "Syllabus/CTFL-Custom/Version2.0"
   },
-  "hidden": {
-    "passingInfo": "合格线是官方公布的，不用说明"
-  },
+  "practiceModeSwitch": true,
   "mockExam": {
     "questionCount": 40,
     "durationMinutes": 60,

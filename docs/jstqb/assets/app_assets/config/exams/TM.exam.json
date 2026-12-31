@@ -40,9 +40,7 @@
     "syllabus": "Syllabus/TM-Custom/Version2.0",
     "officialSyllabus": "Syllabus/TM/Version3.0.J04"
   },
-  "hidden": {
-    "passingInfo": "合格线是官方公布的，不用说明"
-  },
+  "practiceModeSwitch": true,
   "mockExam": {
     "questionCount": 50,
     "durationMinutes": 120,
