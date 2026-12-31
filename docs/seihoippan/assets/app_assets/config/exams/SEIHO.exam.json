@@ -46,9 +46,7 @@
       "version": "2026"
     }
   },
-  "hidden": {
-    "practiceModeSwitch": "待定：题库有补充题，关掉的原因没有记录"
-  },
+  "niboshiPerItem": 6,
   "mockExam": {
     "questionCount": 82,
     "durationMinutes": 40,
@@ -116,7 +114,6 @@
     "single",
     "multiple"
   ],
-  "practiceModeSwitch": false,
   "formats": [
     {
       "key": "truefalse",

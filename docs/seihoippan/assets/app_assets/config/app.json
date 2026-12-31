@@ -14,12 +14,16 @@
       "さっそく学習を始めましょう。"
     ],
     "appStoreID": "6851181723",
+    "playStoreID": "ai.angelheart.seihoippan",
+    "playStoreLive": true,
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",
     "links": {
       "privacy": "https://angelheart.ai/privacy/",
       "terms": "https://angelheart.ai/terms/",
       "support": "https://angelheart.ai/support/",
+      "web": "https://angelheart.ai/seihoippan/",
+      "webShare": "https://angelheart.ai/seihoippan",
       "webTest": "https://angelheart.ai/apps/seihoippan/web-test/komkvluvapx9i29f/"
     },
     "termsRevision": 1,
