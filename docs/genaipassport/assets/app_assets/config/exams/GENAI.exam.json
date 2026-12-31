@@ -86,9 +86,6 @@
       "version": "2027"
     }
   },
-  "hidden": {
-    "practiceModeSwitch": "pika 11-21：生成AI先把切换功能隐藏"
-  },
   "mockExam": {
     "questionCount": 60,
     "durationMinutes": 60,
@@ -128,7 +125,6 @@
     "single",
     "multiple"
   ],
-  "practiceModeSwitch": false,
   "formats": [
     {
       "key": "single",

@@ -58,9 +58,11 @@
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",
     "links": {
-      "privacy": "https://angelheart.ai/apps/genaipassport/privacy/",
-      "terms": "https://angelheart.ai/apps/genaipassport/terms/",
-      "support": "https://angelheart.ai/apps/genaipassport/support/",
+      "privacy": "https://angelheart.ai/privacy/",
+      "terms": "https://angelheart.ai/terms/",
+      "support": "https://angelheart.ai/support/",
+      "web": "https://angelheart.ai/genaipassport/",
+      "webShare": "https://angelheart.ai/genaipassport",
       "webTest": "https://angelheart.ai/apps/genaipassport/web-test/z7uh79mbpgve4cy4/"
     },
     "termsRevision": 2,
