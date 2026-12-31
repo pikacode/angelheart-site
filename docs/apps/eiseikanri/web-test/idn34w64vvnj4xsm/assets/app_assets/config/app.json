@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "appID": "eiseikanri",
+  "brand": {
+    "welcomeMascotColor": "#0F7F6B",
+    "name": {
+      "latin": "衛生管理者",
+      "japanese": "試験対策"
+    },
+    "tagline": "読む・解く・試す",
+    "welcomeMessage": [
+      "さっそく学習を始めましょう。"
+    ],
+    "appStoreID": "0",
+    "appStoreProviderToken": "129453709",
+    "supportEmail": "support@angelheart.ai",
+    "links": {
+      "privacy": "https://angelheart.ai/privacy/",
+      "terms": "https://angelheart.ai/terms/",
+      "support": "https://angelheart.ai/support/",
+      "web": "https://angelheart.ai/eiseikanri/",
+      "webShare": "https://angelheart.ai/eiseikanri",
+      "webTest": "https://angelheart.ai/apps/eiseikanri/web-test/idn34w64vvnj4xsm/"
+    },
+    "termsRevision": 1,
+    "unofficialTitles": [
+      "非公式のアプリです",
+      "問題について",
+      "電卓",
+      "途中退室",
+      "試験日",
+      "特例第一種",
+      "試験の申込み・最新情報"
+    ],
+    "unofficialMessage": [
+      "本アプリは非公式の学習アプリです。公益財団法人安全衛生技術試験協会が作成・承認したものではありません。",
+      "このアプリの問題は、出題範囲と法令をもとに独自に作成したものです。協会が公表している試験問題は収録していません。難易度と模試の回数は、このアプリで決めたものです。計算問題は、練習用に、公表されている試験問題より多めに収録しています。",
+      "本試験では電卓を使えます。電池内蔵（太陽電池を含む）で、音の出ないものに限ります。関数電卓や、スマートフォン・携帯電話の電卓は使えません。使える機能は、協会の「受験の注意事項」で確認してください。",
+      "試験開始から1時間以内は退室できません。途中で退室するときは、着席のまま手を上げて試験監督員に知らせます。退室後は、試験室に戻れません。",
+      "試験日は会場ごとに違います。申込みの前に、協会のホームページで最新の日程を確認してください。",
+      "第二種の免許をお持ちの方は、特例第一種を受験できます。有害業務の関係法令10問と労働衛生10問、計20問で、試験時間は2時間です。",
+      "試験の申込みや最新の情報は、公益財団法人安全衛生技術試験協会の公式サイトでご確認ください。"
+    ],
+    "syllabusAbout": {
+      "points": [
+        "公式の教材では【ありません】。",
+        "法令などの公開資料をもとに書き下ろした解説です。"
+      ]
+    },
+    "markPractice": {
+      "text": "産業医は、常時50人以上の事業場で選任する。",
+      "marked": "常時50人以上"
+    },
+    "intro": "clipboard"
+  },
+  "exams": [
+    "EISEI1",
+    "EISEI2",
+    "EISEI3"
+  ],
+  "brandBooks": [],
+  "groups": [
+    {
+      "id": "eisei1",
+      "sukimaPurchaseName": "衛生管理者 全3科目",
+      "title": "第一種",
+      "dot": {
+        "light": "#08A98C",
+        "dark": "#08A98C"
+      },
+      "exams": [
+        "EISEI1"
+      ]
+    },
+    {
+      "id": "eisei2",
+      "title": "第二種",
+      "dot": {
+        "light": "#4E8FC9",
+        "dark": "#4E8FC9"
+      },
+      "exams": [
+        "EISEI2"
+      ]
+    },
+    {
+      "id": "eisei3",
+      "title": "特例第一種",
+      "dot": {
+        "light": "#A86E9C",
+        "dark": "#A86E9C"
+      },
+      "exams": [
+        "EISEI3"
+      ]
+    }
+  ],
+  "entitlements": [
+    {
+      "id": "eisei1",
+      "sukimaPurchaseName": "衛生管理者 全3科目",
+      "sukimaPurchaseSubtitle": "Health Officer (Type 1 / Type 2)",
+      "exams": [
+        "EISEI1",
+        "EISEI2",
+        "EISEI3"
+      ],
+      "chipLabel": "HO1"
+    },
+    {
+      "id": "eisei2",
+      "exams": [
+        "EISEI2"
+      ],
+      "chipLabel": "HO2"
+    }
+  ],
+  "bundles": [],
+  "appIcons": [
+    {
+      "name": "color",
+      "title": "カラー"
+    },
+    {
+      "name": "night",
+      "title": "ナイト",
+      "alternateName": "AppIcon-Night"
+    },
+    {
+      "name": "simple",
+      "title": "シンプル",
+      "alternateName": "AppIcon-Simple"
+    },
+    {
+      "name": "simple_night",
+      "title": "シンプルナイト",
+      "alternateName": "AppIcon-SimpleNight"
+    }
+  ],
+  "sync": {
+    "root": "apps/eiseikanri/users/{uid}"
+  },
+  "firebase": {},
+  "firebaseDev": {
+    "ios": {
+      "apiKey": "AIzaSyDpm-iylFHyWPdK6Q7lfP_iNGRcSl1dt4o",
+      "appId": "1:572734184295:ios:03d5186e67174f68b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app",
+      "iosBundleId": "ai.angelheart.eiseikanri",
+      "iosClientId": "572734184295-8r3jpkgfs5j4glbgnvdtgfev5fqt329c.apps.googleusercontent.com"
+    }
+  },
+  "revenueCat": {
+    "apiKeys": {}
+  },
+  "questionApi": "https://jstqb-questions.pikacode.workers.dev",
+  "storeKitProducts": {},
+  "inDevelopment": true
+}

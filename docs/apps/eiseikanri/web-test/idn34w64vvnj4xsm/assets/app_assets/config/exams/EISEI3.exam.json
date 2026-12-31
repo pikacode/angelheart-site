@@ -1,0 +1,148 @@
+{
+  "id": "EISEI3",
+  "label": "特例第一種",
+  "chipLabel": "特例第一種",
+  "name": "特例第一種衛生管理者",
+  "japaneseName": "特例第一種衛生管理者",
+  "subtitle": "Health Officer (Type 1, Special)",
+  "purchaseSubtitle": "特例第一種衛生管理者",
+  "certificationName": "特例第一種衛生管理者",
+  "isFree": false,
+  "syllabusVersionNote": "2026年12月時点の法令に対応",
+  "color": {
+    "light": [
+      "#A86E9C",
+      "#864E7A"
+    ],
+    "dark": [
+      "#A86E9C",
+      "#864E7A"
+    ],
+    "buttonLight": [
+      "#A86E9C",
+      "#864E7A"
+    ],
+    "buttonDark": [
+      "#A86E9C",
+      "#864E7A"
+    ],
+    "ink": {
+      "light": "#864E7A",
+      "dark": "#864E7A"
+    },
+    "wrong": {
+      "light": "#2B333D",
+      "dark": "#C9CFD8"
+    }
+  },
+  "chapterShortNames": {},
+  "chapterSubtitles": {},
+  "resources": {
+    "catalog": "大纲",
+    "syllabus": "大纲",
+    "syllabusPrefix": "EISEI"
+  },
+  "niboshiPerItem": 5,
+  "mockExam": {
+    "questionCount": 20,
+    "durationMinutes": 120,
+    "passingCount": 12,
+    "passingOfficial": true,
+    "preparationDays": 30,
+    "chapterQuestionCounts": {
+      "4": 10,
+      "5": 10
+    },
+    "chapterPoints": {
+      "4": 8,
+      "5": 8
+    },
+    "chapterMinPercent": 40,
+    "passingPoints": 96
+  },
+  "free": {
+    "chapters": [],
+    "sections": [
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "5.1"
+    ],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの節"
+    }
+  },
+  "calculator": true,
+  "answerTypes": [
+    "single"
+  ],
+  "railLabel": "特例",
+  "examInfo": {
+    "sections": [
+      {
+        "title": "どんな試験？",
+        "items": [
+          "第二種の免許を持っている人が、第一種を受けるときの試験です。",
+          "20問・2時間です。5つの選択肢から1つ選びます。",
+          "試験手数料は8,800円です。"
+        ]
+      },
+      {
+        "title": "試験科目は？",
+        "items": [
+          "満点は160点です。"
+        ],
+        "table": {
+          "header": [
+            "科目",
+            "範囲",
+            "問題数",
+            "配点"
+          ],
+          "rows": [
+            [
+              "労働衛生",
+              "有害業務",
+              "10問",
+              "80点"
+            ],
+            [
+              "関係法令",
+              "有害業務",
+              "10問",
+              "80点"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "合格ラインは？",
+        "items": [
+          "次の2つを両方満たすと合格です。2科目がそれぞれ40%以上、合計が60%以上（96点以上）。"
+        ]
+      },
+      {
+        "title": "いつ受けられる？",
+        "items": [
+          "全国の安全衛生技術センターで、年に何回も行われています。試験日は会場ごとに違います。",
+          "申し込みは、試験日の2か月前からです。オンラインと郵送は14日前までです。",
+          "定員に達すると、期間中でも受付が終わります。早めに申し込みましょう。"
+        ]
+      },
+      {
+        "title": "試験で使えるものは？",
+        "items": [
+          "四則計算や％、√ などの基本的な電卓は使えます。関数電卓は使えません。",
+          "定規も使えます。"
+        ]
+      }
+    ],
+    "officialUrl": "https://www.exam.or.jp/introduction/h_shokai502",
+    "note": "このアプリは、安全衛生技術試験協会とは関係のない非公式アプリです。"
+  },
+  "bookLabel": "特例"
+}
