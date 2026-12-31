@@ -14,12 +14,16 @@
       "あとからいつでも切り替えられます。"
     ],
     "appStoreID": "6851181520",
+    "playStoreID": "ai.angelheart.sonpoippan",
+    "playStoreLive": true,
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",
     "links": {
       "privacy": "https://angelheart.ai/privacy/",
       "terms": "https://angelheart.ai/terms/",
       "support": "https://angelheart.ai/support/",
+      "web": "https://angelheart.ai/sonpoippan/",
+      "webShare": "https://angelheart.ai/sonpoippan",
       "webTest": "https://angelheart.ai/apps/sonpoippan/web-test/vesyyjjvlvb4bclv/"
     },
     "termsRevision": 1,
@@ -235,7 +239,6 @@
       "sdai"
     ]
   },
-  "inDevelopment": true,
   "bundleCheckAllow": [
     "公認会計士",
     "生成AI",

@@ -42,10 +42,7 @@
       "version": "2026"
     }
   },
-  "hidden": {
-    "practiceModeSwitch": "题库没有补充题，切了也一样",
-    "passingInfo": "合格线是官方公布的，不用说明"
-  },
+  "niboshiPerItem": 6,
   "mockExam": {
     "questionCount": 20,
     "durationMinutes": 40,
@@ -83,7 +80,6 @@
   "answerTypes": [
     "single"
   ],
-  "practiceModeSwitch": false,
   "formats": [
     {
       "key": "truefalse",
