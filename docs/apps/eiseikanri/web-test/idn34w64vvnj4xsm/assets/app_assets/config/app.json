@@ -11,7 +11,8 @@
     "welcomeMessage": [
       "さっそく学習を始めましょう。"
     ],
-    "appStoreID": "0",
+    "appStoreID": "6854732512",
+    "playStoreID": "ai.angelheart.eiseikanri",
     "appStoreProviderToken": "129453709",
     "supportEmail": "support@angelheart.ai",
     "links": {
@@ -99,7 +100,8 @@
     {
       "id": "eisei1",
       "sukimaPurchaseName": "衛生管理者 全3科目",
-      "sukimaPurchaseSubtitle": "Health Officer (Type 1 / Type 2)",
+      "purchaseSubtitle": "第一種・第二種・特例第一種",
+      "sukimaPurchaseSubtitle": "第一種・第二種・特例第一種",
       "exams": [
         "EISEI1",
         "EISEI2",
@@ -153,9 +155,19 @@
     }
   },
   "revenueCat": {
-    "apiKeys": {}
+    "apiKeys": {
+      "ios": "appl_fiEBeRczCAsjElZfQoGGICyEPxz",
+      "android": "goog_yUDzkAeFYrunFolZShFOzbCDojP"
+    }
   },
   "questionApi": "https://jstqb-questions.pikacode.workers.dev",
-  "storeKitProducts": {},
+  "storeKitProducts": {
+    "eiseikanri.eisei1.full": [
+      "eisei1"
+    ],
+    "eiseikanri.eisei2.full": [
+      "eisei2"
+    ]
+  },
   "inDevelopment": true
 }

@@ -5,7 +5,7 @@
   "name": "第二種衛生管理者",
   "japaneseName": "第二種衛生管理者",
   "subtitle": "Health Officer (Type 2)",
-  "purchaseSubtitle": "第二種衛生管理者",
+  "purchaseSubtitle": "Health Officer (Type 2)",
   "certificationName": "第二種衛生管理者",
   "isFree": false,
   "syllabusVersionNote": "2026年12月時点の法令に対応",
@@ -60,6 +60,7 @@
       "3": 10
     },
     "chapterMinPercent": 40,
+    "rangeName": "科目",
     "passingPoints": 180,
     "typeGroups": {
       "計算": [
