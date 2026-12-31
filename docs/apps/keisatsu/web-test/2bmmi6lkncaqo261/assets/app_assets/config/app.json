@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "appID": "keisatsu",
+  "brand": {
+    "welcomeMascotColor": "#4460A7",
+    "name": {
+      "latin": "警察官昇任",
+      "japanese": "試験対策"
+    },
+    "tagline": "読む・解く・試す",
+    "welcomeMessage": [
+      "さっそく学習を始めましょう。"
+    ],
+    "appStoreID": "0",
+    "appStoreProviderToken": "129453709",
+    "supportEmail": "support@angelheart.ai",
+    "links": {
+      "privacy": "https://angelheart.ai/privacy/",
+      "terms": "https://angelheart.ai/terms/",
+      "support": "https://angelheart.ai/support/",
+      "web": "https://angelheart.ai/keisatsu/",
+      "webShare": "https://angelheart.ai/keisatsu",
+      "webTest": "https://angelheart.ai/apps/keisatsu/web-test/2bmmi6lkncaqo261/"
+    },
+    "termsRevision": 1,
+    "unofficialTitles": [
+      "非公式のアプリです",
+      "問題・解説について",
+      "試験の申込み・最新情報"
+    ],
+    "unofficialMessage": [
+      "本アプリは非公式の学習アプリです。警察庁・各都道府県警察が作成・承認したものではありません。",
+      "問題・解説は法令などの公開資料をもとに独自に作成したもので、実際の試験問題や公式教材ではありません。",
+      "昇任試験の日程や出題範囲などの最新情報は、所属する都道府県警察の案内でご確認ください。"
+    ],
+    "syllabusAbout": {
+      "points": [
+        "公式の教材では【ありません】。",
+        "法令などの公開資料をもとに書き下ろした解説です。"
+      ]
+    },
+    "markPractice": {
+      "text": "現行犯逮捕は、だれでもでき、後の請求も要らない。",
+      "marked": "だれでもでき"
+    },
+    "intro": "rise"
+  },
+  "exams": [
+    "KSA"
+  ],
+  "brandBooks": [],
+  "groups": [
+    {
+      "id": "keisatsu",
+      "title": "昇任試験（択一）",
+      "dot": {
+        "light": "#4460A7",
+        "dark": "#4460A7"
+      },
+      "exams": [
+        "KSA"
+      ]
+    }
+  ],
+  "entitlements": [
+    {
+      "id": "keisatsu",
+      "exams": [
+        "KSA"
+      ],
+      "chipLabel": "POLICE"
+    }
+  ],
+  "bundles": [],
+  "appIcons": [
+    {
+      "name": "color",
+      "title": "カラー"
+    },
+    {
+      "name": "night",
+      "title": "ナイト",
+      "alternateName": "AppIcon-Night"
+    },
+    {
+      "name": "simple",
+      "title": "シンプル",
+      "alternateName": "AppIcon-Simple"
+    },
+    {
+      "name": "simple_night",
+      "title": "シンプルナイト",
+      "alternateName": "AppIcon-SimpleNight"
+    }
+  ],
+  "sync": {
+    "root": "apps/keisatsu/users/{uid}"
+  },
+  "firebase": {
+    "android": {
+      "apiKey": "AIzaSyDBR8Edsi1tVEkQZeHY1Hmf7OYQ1N0_ZHU",
+      "appId": "1:23389998110:android:9b2d9d067082755871320f",
+      "messagingSenderId": "23389998110",
+      "projectId": "pikacode-jstqb",
+      "authDomain": "angelheart.ai",
+      "storageBucket": "pikacode-jstqb.firebasestorage.app"
+    }
+  },
+  "firebaseDev": {
+    "ios": {
+      "apiKey": "AIzaSyDpm-iylFHyWPdK6Q7lfP_iNGRcSl1dt4o",
+      "appId": "1:572734184295:ios:b0e01e72b9a0e493b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app",
+      "iosBundleId": "ai.angelheart.keisatsu",
+      "iosClientId": "572734184295-9kla1rhp2adipgvr7mpef99b4nucifot.apps.googleusercontent.com"
+    },
+    "android": {
+      "apiKey": "AIzaSyBl58BnC71KAdkBIRIOswherr-YdVHBEck",
+      "appId": "1:572734184295:android:a2cab6913241e852b46dc2",
+      "messagingSenderId": "572734184295",
+      "projectId": "pikacode-jstqb-dev",
+      "authDomain": "test.angelheart.ai",
+      "storageBucket": "pikacode-jstqb-dev.firebasestorage.app"
+    }
+  },
+  "revenueCat": {
+    "apiKeys": {}
+  },
+  "questionApi": "https://jstqb-questions.pikacode.workers.dev",
+  "storeKitProducts": {},
+  "inDevelopment": true,
+  "bundleCheckAllow": [
+    "生成AI"
+  ]
+}

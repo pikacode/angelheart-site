@@ -1,0 +1,216 @@
+{
+  "id": "KSA",
+  "label": "警察昇任",
+  "chipLabel": "警察昇任",
+  "name": "警察官昇任試験",
+  "japaneseName": "警察官昇任試験",
+  "subtitle": "Police Promotion Exam",
+  "purchaseSubtitle": "警察官昇任試験",
+  "certificationName": "警察官昇任試験",
+  "isFree": false,
+  "syllabusVersionNote": "2026年12月時点の法令に対応",
+  "color": {
+    "light": [
+      "#607FCB",
+      "#4460A7"
+    ],
+    "dark": [
+      "#607FCB",
+      "#4460A7"
+    ],
+    "buttonLight": [
+      "#607FCB",
+      "#4460A7"
+    ],
+    "buttonDark": [
+      "#607FCB",
+      "#4460A7"
+    ],
+    "ink": {
+      "light": "#4460A7",
+      "dark": "#4460A7"
+    },
+    "wrong": {
+      "light": "#2B333D",
+      "dark": "#C9CFD8"
+    }
+  },
+  "chapterShortNames": {},
+  "chapterSubtitles": {},
+  "resources": {
+    "catalog": "大纲",
+    "syllabus": "大纲",
+    "syllabusPrefix": "KSA",
+    "index": {
+      "official": "../research/警察官昇任試験/大纲结构.json",
+      "version": "2026"
+    }
+  },
+  "niboshiPerItem": 3,
+  "mockExam": {
+    "questionCount": 50,
+    "durationMinutes": 120,
+    "passingCount": 30,
+    "passingOfficial": false,
+    "preparationDays": 90,
+    "chapterQuestionCounts": {
+      "1": 5,
+      "2": 6,
+      "3": 5,
+      "4": 6,
+      "5": 3,
+      "6": 8,
+      "7": 4,
+      "8": 4,
+      "9": 4,
+      "10": 4,
+      "11": 1
+    },
+    "levelGroups": {
+      "easy": [
+        "K1"
+      ],
+      "medium": [
+        "K2"
+      ],
+      "hard": [
+        "K3"
+      ]
+    },
+    "chapterLevelQuestionCounts": {
+      "1": {
+        "easy": 1,
+        "medium": 3,
+        "hard": 1
+      },
+      "2": {
+        "easy": 1,
+        "medium": 3,
+        "hard": 2
+      },
+      "3": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 2
+      },
+      "4": {
+        "easy": 1,
+        "medium": 3,
+        "hard": 2
+      },
+      "5": {
+        "easy": 1,
+        "medium": 1,
+        "hard": 1
+      },
+      "6": {
+        "easy": 2,
+        "medium": 4,
+        "hard": 2
+      },
+      "7": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "8": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "9": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "10": {
+        "easy": 0,
+        "medium": 2,
+        "hard": 2
+      },
+      "11": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 1
+      }
+    },
+    "levelQuestionCounts": {
+      "easy": 10,
+      "medium": 24,
+      "hard": 16
+    },
+    "typeField": "sampleType",
+    "typeQuestionCounts": {
+      "単一選択": 50
+    }
+  },
+  "free": {
+    "chapters": [
+      "1"
+    ],
+    "sections": [
+      "2.1",
+      "2.2",
+      "2.3",
+      "3.1",
+      "4.1",
+      "5.1",
+      "6.1",
+      "7.1",
+      "8.1",
+      "9.1",
+      "10.1",
+      "11.1"
+    ],
+    "labels": {
+      "free": "範囲",
+      "locked": "残りの節"
+    }
+  },
+  "calculator": false,
+  "answerTypes": [
+    "single"
+  ],
+  "railLabel": "警察",
+  "examInfo": {
+    "sections": [
+      {
+        "title": "どんな試験？",
+        "items": [
+          "警察官が巡査部長・警部補・警部に昇任するための試験です。各都道府県警察が実施します。",
+          "択一式（短答式）の科目は、憲法・警察法・警察官職務執行法・刑法・刑事訴訟法・行政法などの法学と、警察実務、社会常識です。",
+          "択一式のあとに、論文・面接・術科などの試験があります。",
+          "試験の形式・科目・出題数・時間は、都道府県警察や階級、年度によって異なります。"
+        ]
+      },
+      {
+        "title": "何割とればいい？",
+        "items": [
+          "合格点は公表資料で確認できていません。"
+        ]
+      },
+      {
+        "title": "模擬試験の設定",
+        "items": [
+          "模擬試験の50問・120分・科目配分は、公開されている規程の一例を参考にした本アプリの設定です。"
+        ]
+      },
+      {
+        "title": "収録していないもの",
+        "items": [
+          "論文・面接・術科・選択式は収録していません。"
+        ]
+      },
+      {
+        "title": "受験の前に",
+        "items": [
+          "受験する警察の実施要領を必ず確認してください。",
+          "法令は2026年12月25日時点で施行されているものに対応しています。"
+        ]
+      }
+    ],
+    "officialUrl": "https://www.npa.go.jp/link/prefectural.html",
+    "note": "このアプリは、警察庁・都道府県警察とは関係のない非公式アプリです。"
+  },
+  "bookLabel": "警察"
+}
