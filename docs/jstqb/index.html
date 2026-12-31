@@ -157,11 +157,12 @@
       if (!hasCtfl) ctfl.remove();
       let wide = null;
       function place() {
-        const w = innerWidth, h = innerHeight, isWide = w >= 874;
+        const w = innerWidth, h = innerHeight;
+        const isPhone = Math.min(screen.width, screen.height) < 600, isWide = !isPhone && w >= 874;
         const box = sprite ? sprite.phone : {};
-        const k = isWide ? Math.min(1, w / 1180, h / 820) : 1;
-        const iw = isWide ? 900 * k : box.boxW || 230, ih = isWide ? 162 * k : 140;
-        const top = isWide ? (h - 820 * k) / 2 + 190 * k : h * 324 / 874 - 70;
+        const k = isWide ? Math.min(1, w / 1180, h / 820) : isPhone ? Math.min(1, w / 402) : 1;
+        const iw = (isWide ? 900 : box.boxW || 230) * k, ih = (isWide ? 162 : 140) * k;
+        const top = isWide ? (h - 820 * k) / 2 + 190 * k : h * 324 / 874 - 70 * k;
         if (isWide) root.style.setProperty('--k', k);
         if (isWide !== wide) {
           wide = isWide;
@@ -175,7 +176,7 @@
         }
         if (sprite) Object.assign(img.style, { width: iw + 'px', height: ih + 'px', left: (w - iw) / 2 + 'px', top: top + 'px' });
         if (hasCtfl) {
-          const s = (isWide ? 86.5 / 72 * k : 1) / 3, bottom = top + (isWide ? 95 * k : 80);
+          const s = (isWide ? 86.5 / 72 : 1) * k / 3, bottom = top + (isWide ? 95 : 80) * k;
           Object.assign(ctfl.style, { width: box.cw * s + 'px', height: box.ch * s + 'px', left: w / 2 + (box.x - box.w / 2) * s + 'px', top: bottom + (box.y - 240) * s + 'px',
             transformOrigin: box.px * s + 'px ' + box.py * s + 'px', transform: 'rotate(-9deg)' });
         }
